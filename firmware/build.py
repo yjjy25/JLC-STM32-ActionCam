@@ -67,3 +67,5 @@ build("sensor-probe", ["src/probe.c", "src/camera.c"])
 
 SD = ["src/sd.c", "src/storage.c", "third_party/fatfs/ff.c"]
 build("card-probe", ["src/card_probe.c", *SD])
+LCD = ["-Ithird_party/tjpgd", "src/lcd.c", "src/view.c", "third_party/tjpgd/tjpgd.c"]
+build("view-probe", ["-DWITH_VIEW", "src/probe.c", "src/camera.c", *LCD])

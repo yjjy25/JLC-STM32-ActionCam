@@ -46,3 +46,15 @@ python firmware/tests/card.py
 文件名格式 `TC000000.JPG`、`TC000001.AVI`，只允许新建。每 10 帧更新头并同步一次，剩余空间不足 160 KiB 就停止接收新帧，尽量为封尾保留空间。未装独立实时时钟，目录日期使用 2026-01-01 占位。若掉电、掉卡，先复制卡内数据，再检查或修复副本。
 
 文件系统为 STM32CubeF4 1.28.3 内的 [FatFs R0.12c](https://elm-chan.org/fsw/ff/)（ChaN，2017），保留 [ff.c 中的许可](third_party/fatfs/ff.c)。本项目自配 ffconf.h、固定宽度整数类型和 SPI2 块设备驱动。
+
+## 取景窗口和背光
+
+`view-probe` 用于验证微雪 [0.96 英寸 160 × 80 ST7735S](https://www.waveshare.com/wiki/0.96inch_LCD_Module) 取景，不写卡。SPI1 仅发送，预设 12 MHz。横屏使用 MADCTL 0xA8，起点偏移 (1, 26)，BL 接 TIM3 通道 3，经模组自带三极管调光。面板参数取自[微雪示例](https://files.waveshare.com/upload/8/8d/LCD_Module_code.zip)，参见[许可](third_party/Waveshare-LCD.txt)。JPEG 解码用 [ChaN TJpgDec R0.03](third_party/tjpgd/tjpgd.c)，启用缩小和 RGB565。取景缓冲与解码区占 CCM 31 KiB。SPI 无面板回读，软件不能检测屏幕是否实际点亮。
+
+```sh
+python firmware/tests/view.py
+```
+
+预期 QVGA 和 VGA 两行 PASS。合成图卡经过单片机同款 C 解码器，保留四个边角，缩放成 104 × 78。测试要求 8112 个目标像素各写一次，之后和 OpenCV 解码结果对比。右侧为状态栏。下图由软件帧缓冲放大，屏幕安装、色序与亮度有待实测。
+
+![合成图卡取景测试](../outputs/firmware/synthetic-view.png)
