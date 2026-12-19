@@ -21,8 +21,8 @@
 | 引脚与工程核验 | 发现冲突、漏接、网表差异，异常退出码非零 | 38 路和两份网表通过 |
 | 相机原理图 | 可编辑工程、器件编号、接口依据和逐脚复查 | 三页已核对，原理图 DRC 0 项 |
 | PCB | 工程重开后导出网络、飞线、DRC 和制造资料 | 重开后飞线 0、DRC 0，[打样资料](outputs/manufacturing/)已导出 |
-| 固件 | 交叉编译及离线记录回放检查 | 待完成 |
-| 视频 | 项目介绍、真实操作、异常案例、核验结果和复现步骤 | 待完成 |
+| 固件 | 交叉编译及离线记录回放检查 | HEX/BIN 构建与 603 帧离线回放通过 |
+| 视频 | 项目介绍、真实操作、异常案例、核验结果和复现步骤 | v2 已完成，2 分 54 秒 |
 | 样机 | 实测安全充电、启动、拍摄、录像、回读、温升与续航 | 待实物 |
 
 [活动页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) · [过程分享活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem/share)
@@ -102,6 +102,6 @@ python -m unittest discover -s tests -p test_fab.py -v
 - [固件构建与操作说明](firmware/README.md)
 - [默认构建 HEX、ELF 与独立自检目标](outputs/firmware/)
 - [803040 电池托架与复现说明](mechanical/README.md)
-- [项目完整过程视频](media/TRAIL407-R1-process.mp4) · [字幕](media/TRAIL407-R1-process.srt)
+- [从 0 到 1 的过程视频 v2](media/TRAIL407-R1-process-v2.mp4) · [字幕](media/TRAIL407-R1-process-v2.srt)
 
 视频中的屏幕、录像和 SD 卡均为电脑上的合成或虚拟测试。尚未进行实体板上电、充电、拍摄、温升、续航和防水测试。
