@@ -20,12 +20,16 @@
 | 供电预算 | 标称、低电、过载案例可复现，区分估算与实测 | 6 项离线测试通过 |
 | 引脚与工程核验 | 发现冲突、漏接、网表差异，异常退出码非零 | 38 路和两份网表通过 |
 | 相机原理图 | 可编辑工程、器件编号、接口依据和逐脚复查 | 三页已核对，原理图 DRC 0 项 |
-| PCB | 工程重开后导出网络、飞线、DRC 和制造资料 | 全板布通，飞线 0，DRC 0，待导出复核 |
+| PCB | 工程重开后导出网络、飞线、DRC 和制造资料 | 重开后飞线 0、DRC 0，[打样资料](outputs/manufacturing/)已导出 |
 | 固件 | 交叉编译及离线记录回放检查 | 待完成 |
 | 视频 | 项目介绍、真实操作、异常案例、核验结果和复现步骤 | 待完成 |
 | 样机 | 实测安全充电、启动、拍摄、录像、回读、温升与续航 | 待实物 |
 
 [活动页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) · [过程分享活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem/share)
+
+![TRAIL 407 R1 顶层制造数据预览](outputs/pcb-front.png)
+
+[背面](outputs/pcb-back.png) · [嘉立创画布](outputs/pcb-editor.png) · [PCB DRC](outputs/pcb-drc.json) · [核验摘要](outputs/pcb-check.json) · [STEP 装配参考](outputs/Trail407-R1-3D.zip)
 
 ## 用电脑复现
 
