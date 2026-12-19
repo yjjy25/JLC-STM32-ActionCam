@@ -96,3 +96,12 @@ python -m unittest discover -s tests -p test_fab.py -v
 
 前两条都应返回 PASS。第三条有 6 组测试，包含误装 R7、误用母座原点、飞针电池极性错误、重叠钢网和缺层案例。prepare 只处理本版 R7 的两个钢网开口，检查失败不交付新包。重复过滤会被拒绝。更改版图时须复核几何条件与禁装策略。
 
+
+## 固件、托架和视频
+
+- [固件构建与操作说明](firmware/README.md)
+- [默认构建 HEX、ELF 与独立自检目标](outputs/firmware/)
+- [803040 电池托架与复现说明](mechanical/README.md)
+- [项目完整过程视频](media/TRAIL407-R1-process.mp4) · [字幕](media/TRAIL407-R1-process.srt)
+
+视频中的屏幕、录像和 SD 卡均为电脑上的合成或虚拟测试。尚未进行实体板上电、充电、拍摄、温升、续航和防水测试。
