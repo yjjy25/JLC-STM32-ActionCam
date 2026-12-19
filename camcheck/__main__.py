@@ -1,0 +1,31 @@
+"""Run from the checkout with python -m camcheck."""
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .power import evaluate, report
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Camera engineering checks")
+    actions = parser.add_subparsers(required=True, dest="action")
+    power = actions.add_parser("power", help="evaluate one battery-only load scenario")
+    power.add_argument("--profile", type=Path, default=Path("design/power.json"))
+    power.add_argument("--cell-v", type=float)
+    power.add_argument("--extra-peak-ma", type=float, default=0)
+    args = parser.parse_args(argv)
+    try:
+        if args.action == "power":
+            profile = json.loads(args.profile.read_text(encoding="utf-8-sig"))
+            result = report(evaluate(profile, args.cell_v, args.extra_peak_ma))
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0 if result["state"] == "PASS" else 1
+    except (ValueError, KeyError, TypeError, OSError, AttributeError, OverflowError) as exc:
+        print(f"invalid input: {exc}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,31 @@
+{
+  "cell": {
+    "designation": "803040, 1S protected pouch, two flying leads",
+    "nominal_v": 3.7,
+    "capacity_mah": 1000,
+    "assumed_full_v": 4.2,
+    "stop_v": 3.3,
+    "usable_fraction": 0.8,
+    "provisional_peak_ma": 800,
+    "provisional_charge_ma": 300
+  },
+  "rail": {
+    "part": "TPS63001DRCR",
+    "v": 3.3,
+    "average_efficiency": 0.90,
+    "peak_efficiency": 0.85,
+    "design_peak_ma": 600
+  },
+  "charge": {
+    "part": "BQ24074RGTR",
+    "vbus_v": 5.0,
+    "iset_ohm": 3570
+  },
+  "loads_ma": {
+    "STM32F407": [75, 120],
+    "OV2640_module": [65, 100],
+    "LCD_and_backlight": [25, 50],
+    "microSD": [40, 250],
+    "other": [5, 10]
+  }
+}

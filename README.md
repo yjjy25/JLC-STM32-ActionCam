@@ -17,7 +17,7 @@
 
 | 目标 | 验收依据 | 状态 |
 |---|---|---|
-| 供电预算 | 标称、低电、过载案例可复现，区分估算与实测 | 开发中 |
+| 供电预算 | 标称、低电、过载案例可复现，区分估算与实测 | 6 项离线测试通过 |
 | 引脚与工程核验 | 发现冲突、漏接、网表差异，异常退出码非零 | 待完成 |
 | 相机原理图 | 可编辑工程、器件编号、接口依据和逐脚复查 | 待完成 |
 | PCB | 工程重开后导出网络、飞线、DRC 和制造资料 | 待完成 |
@@ -26,3 +26,25 @@
 | 样机 | 实测安全充电、启动、拍摄、录像、回读、温升与续航 | 待实物 |
 
 [活动页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) · [过程分享活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem/share)
+
+## 用电脑复现
+
+安装 Python 3.10 或更高版本和 Git，使用终端进入仓库根目录。核验工具仅用标准库。退出码 0 表示满足当前建模条件，1 表示发现问题，2 表示输入或参数错误。
+
+```sh
+git clone https://github.com/yjjy25/JLC-STM32-ActionCam.git
+cd JLC-STM32-ActionCam
+python -m unittest discover -s tests -v
+```
+
+| 案例 | 命令 | 预期 |
+|---|---|---|
+| 标称负载 | `python -m camcheck power` | PASS，平均 210 mA，峰值 530 mA |
+| 低电量 | `python -m camcheck power --cell-v 3.2` | HOLD，LOW_VOLTAGE，退出 1 |
+| 额外写入浪涌 | `python -m camcheck power --extra-peak-ma 300` | HOLD，RAIL_OVERLOAD 与 CELL_BUDGET，退出 1 |
+| 单位错误 | `python -m camcheck power --cell-v 3700` | 无效输入，退出 2 |
+
+可复制并修改 [预算配置](design/power.json)，通过 `--profile 文件名` 指定。每项负载按平均、峰值两个 mA 数填写。各负载、可用容量比例、效率、0.8 A 放电和 0.3 A 充电门槛均为设计假设。电池允许值须查供应商规格。3.7 Wh × 80% × 90% ÷ 0.693 W 得到满电使用约 3.84 小时的情景估算。改变电压仅计算瞬时电流和低电告警，runtime_h 始终指满电预算。充电损耗仅按线性恒流压差估算，未计并发系统供电、热调节或预充。
+
+[TI BQ24074](https://www.ti.com/lit/ds/symlink/bq24074.pdf) 的 3.57 kΩ ISET 对应典型 249 mA，按 975 AΩ 和 −1% 电阻计算的上沿约 276 mA。[TPS63001](https://www.ti.com/lit/ds/symlink/tps63001.pdf) 提供固定 3.3 V 升降压。核验通过只表示符合配置内的筛选条件。
+
