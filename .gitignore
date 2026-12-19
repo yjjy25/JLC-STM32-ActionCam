@@ -9,3 +9,13 @@ build/
 .DS_Store
 Thumbs.db
 local/
+media/assets/
+media/audio/
+media/segments/
+media/check-*.png
+media/concat.txt
+media/narration.json
+make_video.py
+make_audio.ps1
+make_edge_audio.py
+tts_test.py
