@@ -3,6 +3,8 @@
 import argparse
 import json
 import sys
+from xml.etree.ElementTree import ParseError
+from .pins import inspect, read_io
 from pathlib import Path
 
 from .power import evaluate, report
@@ -15,14 +17,19 @@ def main(argv=None):
     power.add_argument("--profile", type=Path, default=Path("design/power.json"))
     power.add_argument("--cell-v", type=float)
     power.add_argument("--extra-peak-ma", type=float, default=0)
+    pins = actions.add_parser("pins", help="check the selected STM32F407VE routes")
+    pins.add_argument("--csv", type=Path, default=Path("design/io.csv"))
+    pins.add_argument("--xml", type=Path, help="optional ST open pin data XML")
     args = parser.parse_args(argv)
     try:
         if args.action == "power":
             profile = json.loads(args.profile.read_text(encoding="utf-8-sig"))
             result = report(evaluate(profile, args.cell_v, args.extra_peak_ma))
+        elif args.action == "pins":
+            result = inspect(read_io(args.csv), args.xml)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["state"] == "PASS" else 1
-    except (ValueError, KeyError, TypeError, OSError, AttributeError, OverflowError) as exc:
+    except (ParseError, ValueError, KeyError, TypeError, OSError, AttributeError, OverflowError) as exc:
         print(f"invalid input: {exc}", file=sys.stderr)
         return 2
 
