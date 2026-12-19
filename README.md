@@ -102,6 +102,7 @@ python -m unittest discover -s tests -p test_fab.py -v
 - [固件构建与操作说明](firmware/README.md)
 - [默认构建 HEX、ELF 与独立自检目标](outputs/firmware/)
 - [803040 电池托架与复现说明](mechanical/README.md)
+- [嘉立创实录快节奏版 v3](media/TRAIL407-R1-camera-v3.mp4) · [字幕](media/TRAIL407-R1-camera-v3.srt)
 - [从 0 到 1 的过程视频 v2](media/TRAIL407-R1-process-v2.mp4) · [字幕](media/TRAIL407-R1-process-v2.srt)
 
 视频中的屏幕、录像和 SD 卡均为电脑上的合成或虚拟测试。尚未进行实体板上电、充电、拍摄、温升、续航和防水测试。
