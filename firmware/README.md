@@ -16,3 +16,19 @@ python firmware/tests/media.py
 ## 容器与限制
 
 单段最多 600 帧，每帧上限 96 KiB。每个 JPEG 作为关键帧写成 AVI 1.0 的 `00dc` 块。正常收尾时写入 `idx1`，并用有效帧数和记录时长生成平均播放速率。播放器按该平均速率匀速回放，不能保存每一帧实际的采集间隔。无音轨。写入器可周期性回填未带索引的头部并同步文件，但突发断电或拔卡仍可能损坏 FAT 与最后一段录像。
+
+## 交叉编译与自检
+
+安装 [Arm GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) 的 arm-none-eabi 工具链及 [STM32CubeF4](https://github.com/STMicroelectronics/STM32CubeF4) 1.28.3（含 CMSIS 子模块）。把工具链 bin 目录加入当前终端 PATH，或用 `--bin` 指定。Cube 默认位于用户目录下的 `STM32Cube/Repository/STM32Cube_FW_F4_V1.28.3`。可用 `--cube` 指向其他位置。
+
+```sh
+python firmware/build.py
+```
+
+构建使用 Cortex-M4F 硬浮点配置。脚本验证栈顶与复位入口，链接器强制采集缓冲放进 DMA 可访问的 SRAM 并预留至少 12 KiB 栈。生成目录是 `firmware/build/`，含 ELF、HEX、BIN 与映射文件。构建脚本不连接调试器，不烧录。
+
+`sensor-probe` 是首板自检程序。上电前检查供电、接口方向、绝缘和限流。先以受控电源验证 3V3，断电后装摄像头。J3 的 6 脚接 3.3 V TTL 接收端，3 脚共地，115200 8N1。USB-C 没有串口数据。探测程序只报告 SYS 电压、PG 状态、传感器编号和 QVGA/VGA JPEG 长度，绝不写卡。预期读到十进制 38/65 或 38/66。这里只验证过交叉编译，仍需上板查看真实输出。
+
+- HSI 16 MHz 作为 PA8 的 XCLK，内核 96 MHz。软 SCCB 使用 PB10/PB11，模组须带上拉。PD11 只拉低或释放 RESET。DCMI 在 DMA2 Stream1 Channel1 上单次采集，预设 VSYNC 高有效、HREF 在高电平传送数据、PCLK 上升沿取样。采集逾时 750 ms。若 ID 正确但多次无帧，先用示波器核对信号，再按测量值尝试 `--vsync-high 0` 或 `--pclk-rising 0`，一次只改一个条件。
+- PC0 的 1:2 分压取自开关后的系统电源。电压估算依赖 VDDA 和阻值误差，可用 `--vdda-mv 3290` 等实测值校准。PC1 仅判断外部电源是否有效，不能推导充满状态。
+- 参考[微雪 OV2640](https://www.waveshare.com/wiki/OV2640_Camera_Board) 和 [OV2640 寄存器表](https://github.com/espressif/esp32-camera/tree/823cf9d4056e47a926a095d9f7a3a250a9ee99cd/sensors/private_include)。仅移植 Espressif 的传感器初始化表，删去无关模式并改为 STM32 闪存常量，寄存器定义源于 OpenMV。保留原始版权和 [Apache 2.0、MIT 许可](third_party/ov2640/)。CMSIS 启动文件和系统时钟文件由本机 STM32CubeF4 提供。
