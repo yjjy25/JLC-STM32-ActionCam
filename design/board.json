@@ -1,0 +1,1169 @@
+{
+  "J1": {
+    "lcsc": "C283541",
+    "value": "TYPE-C-31-M-16",
+    "mpn": "TYPE-C-31-M-16",
+    "footprint": "TYPE-C-SMD_TYPE-C-31-M-16",
+    "nets": {
+      "B12": "GND",
+      "B9": "VBUS",
+      "A5": "CC1",
+      "B5": "CC2",
+      "A9": "VBUS",
+      "A12": "GND",
+      "1": "GND",
+      "2": "GND",
+      "3": "GND",
+      "4": "GND"
+    },
+    "note": "5 V Type-C power only",
+    "dnp": false,
+    "uid": "gge2"
+  },
+  "U4": {
+    "lcsc": "C7519",
+    "value": "USBLC6-2SC6",
+    "mpn": "USBLC6-2SC6",
+    "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+    "nets": {
+      "1": "CC1",
+      "2": "GND",
+      "3": "CC2",
+      "4": "CC2",
+      "5": "VBUS",
+      "6": "CC1"
+    },
+    "note": "USB CC protection",
+    "dnp": false,
+    "uid": "gge3"
+  },
+  "R1": {
+    "lcsc": "C23186",
+    "value": "5.1kΩ",
+    "mpn": "0603WAF5101T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "CC1",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge4"
+  },
+  "R2": {
+    "lcsc": "C23186",
+    "value": "5.1kΩ",
+    "mpn": "0603WAF5101T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "CC2",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge5"
+  },
+  "F1": {
+    "lcsc": "C2892421",
+    "value": "K1206L050/24AR",
+    "mpn": "K1206L050/24AR",
+    "footprint": "F1206",
+    "nets": {
+      "1": "VBUS",
+      "2": "VUSB"
+    },
+    "note": "0.5 A hold, input PTC",
+    "dnp": false,
+    "uid": "gge6"
+  },
+  "C1": {
+    "lcsc": "C19666",
+    "value": "4.7uF",
+    "mpn": "CL10A475KO8NNNC",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VUSB",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge7"
+  },
+  "J2": {
+    "lcsc": "C54876667",
+    "value": "PZ2.54-1x2PZZ-L11.5",
+    "mpn": "PZ2.54-1x2PZZ-L11.5",
+    "footprint": "HDR-TH_PZ2.54-1X2PZZ-L11.5",
+    "nets": {
+      "1": "BAT",
+      "2": "GND"
+    },
+    "note": "Bare protected pack leads, red to 1 after polarity check",
+    "dnp": true,
+    "uid": "gge8"
+  },
+  "TH1": {
+    "lcsc": "C5346323",
+    "value": "103AT-2",
+    "mpn": "103AT-2",
+    "footprint": "TH-2_103AT-2",
+    "nets": {
+      "1": "TS",
+      "2": "GND"
+    },
+    "note": "Attach insulated bead to battery, both leads to PCB",
+    "dnp": false,
+    "uid": "gge9"
+  },
+  "C2": {
+    "lcsc": "C15850",
+    "value": "10uF",
+    "mpn": "CL21A106KAYNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "BAT",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge10"
+  },
+  "U2": {
+    "lcsc": "C54313",
+    "value": "BQ24074RGTR",
+    "mpn": "BQ24074RGTR",
+    "footprint": "QFN-16_L3.0-W3.0-P0.50-TL-EP1.7",
+    "nets": {
+      "1": "TS",
+      "2": "BAT",
+      "3": "BAT",
+      "4": "CE_N",
+      "5": "GND",
+      "6": "SYS",
+      "7": "PG_N",
+      "8": "GND",
+      "9": "CHG_N",
+      "10": "SYS",
+      "11": "SYS",
+      "12": "ILIM",
+      "13": "VUSB",
+      "14": "TMR",
+      "15": null,
+      "16": "ISET",
+      "17": "GND"
+    },
+    "note": "USB500 selection, ITERM floats, EP tied to ground",
+    "dnp": false,
+    "uid": "gge11"
+  },
+  "R3": {
+    "lcsc": "C22998",
+    "value": "3.57kΩ",
+    "mpn": "0603WAF3571T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "ISET",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge12"
+  },
+  "R4": {
+    "lcsc": "C22998",
+    "value": "3.57kΩ",
+    "mpn": "0603WAF3571T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "ILIM",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge13"
+  },
+  "R5": {
+    "lcsc": "C23206",
+    "value": "56kΩ",
+    "mpn": "0603WAF5602T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "TMR",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge14"
+  },
+  "R6": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "VUSB",
+      "2": "CE_N"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge15"
+  },
+  "R7": {
+    "lcsc": "C21189",
+    "value": "0Ω",
+    "mpn": "0603WAF0000T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "CE_N",
+      "2": "GND"
+    },
+    "note": "Leave open until 4.20 V chemistry, NTC and battery ratings are checked",
+    "dnp": true,
+    "uid": "gge16"
+  },
+  "C3": {
+    "lcsc": "C15850",
+    "value": "10uF",
+    "mpn": "CL21A106KAYNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "SYS",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge17"
+  },
+  "R8": {
+    "lcsc": "C4190",
+    "value": "2.2kΩ",
+    "mpn": "0603WAF2201T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "VUSB",
+      "2": "CHG_A"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge18"
+  },
+  "D1": {
+    "lcsc": "C72044",
+    "value": "19-217/R6C-AL1M2VY/3T",
+    "mpn": "19-217/R6C-AL1M2VY/3T",
+    "footprint": "LED0603-RD",
+    "nets": {
+      "1": "CHG_N",
+      "2": "CHG_A"
+    },
+    "note": "Charge LED, red",
+    "dnp": false,
+    "uid": "gge19"
+  },
+  "U3": {
+    "lcsc": "C28060",
+    "value": "TPS63001DRCR",
+    "mpn": "TPS63001DRCR",
+    "footprint": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR",
+    "nets": {
+      "1": "3V3",
+      "2": "LX2",
+      "3": "GND",
+      "4": "LX1",
+      "5": "SYS",
+      "6": "EN",
+      "7": "GND",
+      "8": "VINA",
+      "9": "GND",
+      "10": "3V3",
+      "11": "GND"
+    },
+    "note": "3.3 V fixed, power save enabled",
+    "dnp": false,
+    "uid": "gge20"
+  },
+  "L1": {
+    "lcsc": "C50543",
+    "value": "2.2uH",
+    "mpn": "SWPA4018S2R2MT",
+    "footprint": "IND-SMD_L4.0-W4.0_SWPA4018S",
+    "nets": {
+      "1": "LX1",
+      "2": "LX2"
+    },
+    "note": "Shielded 2.2 uH",
+    "dnp": false,
+    "uid": "gge21"
+  },
+  "C4": {
+    "lcsc": "C15850",
+    "value": "10uF",
+    "mpn": "CL21A106KAYNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "SYS",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge22"
+  },
+  "R9": {
+    "lcsc": "C22775",
+    "value": "100Ω",
+    "mpn": "0603WAF1000T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "SYS",
+      "2": "VINA"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge23"
+  },
+  "C5": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VINA",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge24"
+  },
+  "C6": {
+    "lcsc": "C45783",
+    "value": "22uF",
+    "mpn": "CL21A226MAQNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge25"
+  },
+  "C7": {
+    "lcsc": "C15850",
+    "value": "10uF",
+    "mpn": "CL21A106KAYNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge26"
+  },
+  "SW1": {
+    "lcsc": "C47020935",
+    "value": "MSK12C02-HB2.0",
+    "mpn": "MSK12C02-HB2.0",
+    "footprint": "SW-TH_MSK12C02-HB2.0",
+    "nets": {
+      "1": "GND",
+      "2": "EN",
+      "3": "SYS",
+      "4": "GND",
+      "5": "GND",
+      "6": "GND",
+      "7": "GND"
+    },
+    "note": "Connect common to SYS to enable the converter",
+    "dnp": false,
+    "uid": "gge27"
+  },
+  "R10": {
+    "lcsc": "C25803",
+    "value": "100kΩ",
+    "mpn": "0603WAF1003T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "EN",
+      "2": "SYS_SENSE"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge28"
+  },
+  "R11": {
+    "lcsc": "C25803",
+    "value": "100kΩ",
+    "mpn": "0603WAF1003T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "SYS_SENSE",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge29"
+  },
+  "C8": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "SYS_SENSE",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge30"
+  },
+  "U1": {
+    "lcsc": "C28730",
+    "value": "STM32F407VET6",
+    "mpn": "STM32F407VET6",
+    "footprint": "LQFP-100_L14.0-W14.0-P0.50-LS16.0-BL",
+    "nets": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": "3V3",
+      "7": null,
+      "8": null,
+      "9": null,
+      "10": "GND",
+      "11": "3V3",
+      "12": null,
+      "13": null,
+      "14": "NRST",
+      "15": "SYS_SENSE",
+      "16": "PG_N",
+      "17": null,
+      "18": null,
+      "19": "3V3",
+      "20": "GND",
+      "21": "VDDA",
+      "22": "VDDA",
+      "23": "LCD_RST",
+      "24": "LCD_DC",
+      "25": "TX",
+      "26": "LCD_CS",
+      "27": "GND",
+      "28": "3V3",
+      "29": "HREF",
+      "30": "LCD_SCK",
+      "31": "PCLK",
+      "32": "LCD_MOSI",
+      "33": null,
+      "34": null,
+      "35": "LCD_BL",
+      "36": null,
+      "37": "BOOT1",
+      "38": null,
+      "39": null,
+      "40": null,
+      "41": null,
+      "42": null,
+      "43": null,
+      "44": null,
+      "45": null,
+      "46": null,
+      "47": "SIOC",
+      "48": "SIOD",
+      "49": "VCAP1",
+      "50": "3V3",
+      "51": "SD_CS",
+      "52": "SD_SCK",
+      "53": "SD_MISO",
+      "54": "SD_MOSI",
+      "55": "SD_CD",
+      "56": null,
+      "57": null,
+      "58": "CAM_RST",
+      "59": null,
+      "60": "LED_REC",
+      "61": "KEY_REC",
+      "62": "KEY_MODE",
+      "63": "D0",
+      "64": "D1",
+      "65": "D2",
+      "66": "D3",
+      "67": "MCO",
+      "68": null,
+      "69": null,
+      "70": null,
+      "71": null,
+      "72": "SWDIO",
+      "73": "VCAP2",
+      "74": "GND",
+      "75": "3V3",
+      "76": "SWCLK",
+      "77": "MIC_WS",
+      "78": "MIC_CK",
+      "79": "D4",
+      "80": "MIC_SD",
+      "81": null,
+      "82": null,
+      "83": null,
+      "84": null,
+      "85": null,
+      "86": null,
+      "87": null,
+      "88": null,
+      "89": null,
+      "90": null,
+      "91": null,
+      "92": "D5",
+      "93": "VSYNC",
+      "94": "BOOT0",
+      "95": "D6",
+      "96": "D7",
+      "97": null,
+      "98": null,
+      "99": "GND",
+      "100": "3V3"
+    },
+    "note": "STM32F407VET6, both units, HSI 16 MHz",
+    "dnp": false,
+    "uid": "gge1"
+  },
+  "C9": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "U1.11",
+    "dnp": false,
+    "uid": "gge31"
+  },
+  "C10": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "U1.19",
+    "dnp": false,
+    "uid": "gge32"
+  },
+  "C11": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "U1.28",
+    "dnp": false,
+    "uid": "gge33"
+  },
+  "C12": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "U1.50",
+    "dnp": false,
+    "uid": "gge34"
+  },
+  "C13": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "U1.75",
+    "dnp": false,
+    "uid": "gge35"
+  },
+  "C14": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "U1.100",
+    "dnp": false,
+    "uid": "gge36"
+  },
+  "C15": {
+    "lcsc": "C19666",
+    "value": "4.7uF",
+    "mpn": "CL10A475KO8NNNC",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "MCU bulk",
+    "dnp": false,
+    "uid": "gge37"
+  },
+  "R12": {
+    "lcsc": "C21189",
+    "value": "0Ω",
+    "mpn": "0603WAF0000T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "VDDA"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge38"
+  },
+  "C16": {
+    "lcsc": "C15849",
+    "value": "1uF",
+    "mpn": "CL10A105KB8NNNC",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VDDA",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge39"
+  },
+  "C17": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VDDA",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge40"
+  },
+  "C18": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VDDA",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge41"
+  },
+  "C19": {
+    "lcsc": "C23630",
+    "value": "2.2uF",
+    "mpn": "CL10A225KO8NNNC",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VCAP1",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge42"
+  },
+  "C20": {
+    "lcsc": "C23630",
+    "value": "2.2uF",
+    "mpn": "CL10A225KO8NNNC",
+    "footprint": "C0603",
+    "nets": {
+      "1": "VCAP2",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge43"
+  },
+  "R13": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "BOOT0",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge44"
+  },
+  "R14": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "BOOT1",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge45"
+  },
+  "R15": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "NRST"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge46"
+  },
+  "C21": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "NRST",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge47"
+  },
+  "SW2": {
+    "lcsc": "C720477",
+    "value": "TS-1088-AR02016",
+    "mpn": "TS-1088-AR02016",
+    "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+    "nets": {
+      "1": "NRST",
+      "2": "GND"
+    },
+    "note": "Reset",
+    "dnp": false,
+    "uid": "gge48"
+  },
+  "J3": {
+    "lcsc": "C22438103",
+    "value": "HX PZ1.27-1x6P ZZ",
+    "mpn": "HX PZ1.27-1x6P ZZ",
+    "footprint": "HDR-TH_HXPZ1.27-ZZ",
+    "nets": {
+      "1": "3V3",
+      "2": "SWDIO",
+      "3": "GND",
+      "4": "SWCLK",
+      "5": "NRST",
+      "6": "TX"
+    },
+    "note": "SWD, target reference and 3.3 V UART TX",
+    "dnp": true,
+    "uid": "gge49"
+  },
+  "R16": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "PG_N"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge50"
+  },
+  "J4": {
+    "lcsc": "C2897410",
+    "value": "PM254-2-09-Z-8.5",
+    "mpn": "PM254-2-09-Z-8.5",
+    "footprint": "HDR-TH_18P-P2.54-V-F-R2-C9-S2.54",
+    "nets": {
+      "1": "3V3",
+      "2": "GND",
+      "3": "SIOC",
+      "4": "SIOD",
+      "5": "VSYNC",
+      "6": "HREF",
+      "7": "PCLK",
+      "8": "XCLK",
+      "9": "D7",
+      "10": "D6",
+      "11": "D5",
+      "12": "D4",
+      "13": "D3",
+      "14": "D2",
+      "15": "D1",
+      "16": "D0",
+      "17": "CAM_RST",
+      "18": "CAM_PD"
+    },
+    "note": "Waveshare OV2640 header P1, view from lens",
+    "dnp": false,
+    "uid": "gge51"
+  },
+  "R17": {
+    "lcsc": "C23140",
+    "value": "33Ω",
+    "mpn": "0603WAF330JT5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "MCO",
+      "2": "XCLK"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge52"
+  },
+  "R18": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "CAM_PD",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge53"
+  },
+  "C22": {
+    "lcsc": "C15850",
+    "value": "10uF",
+    "mpn": "CL21A106KAYNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge54"
+  },
+  "C23": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge55"
+  },
+  "J5": {
+    "lcsc": "C22438105",
+    "value": "HX PZ1.27-1x8P ZZ",
+    "mpn": "HX PZ1.27-1x8P ZZ",
+    "footprint": "HDR-TH_8P-P1.27-V-M",
+    "nets": {
+      "1": "3V3",
+      "2": "GND",
+      "3": "LCD_MOSI",
+      "4": "LCD_CLK",
+      "5": "LCD_CS",
+      "6": "LCD_DC",
+      "7": "LCD_RST",
+      "8": "LCD_BL"
+    },
+    "note": "Waveshare 0.96 LCD J1 pin order, short harness",
+    "dnp": true,
+    "uid": "gge56"
+  },
+  "R19": {
+    "lcsc": "C23140",
+    "value": "33Ω",
+    "mpn": "0603WAF330JT5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "LCD_SCK",
+      "2": "LCD_CLK"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge57"
+  },
+  "R20": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "LCD_CS"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge58"
+  },
+  "C24": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge59"
+  },
+  "J6": {
+    "lcsc": "C54803424",
+    "value": "JXT-PZ1.27-1X5P-A1",
+    "mpn": "JXT-PZ1.27-1X5P-A1",
+    "footprint": "HDR-TH_5P-P1.27-V-M",
+    "nets": {
+      "1": "3V3",
+      "2": "GND",
+      "3": "MIC_WS",
+      "4": "MIC_CK",
+      "5": "MIC_SD"
+    },
+    "note": "Reserved I2S3 microphone interface",
+    "dnp": true,
+    "uid": "gge60"
+  },
+  "J7": {
+    "lcsc": "C91145",
+    "value": "TF-01A",
+    "mpn": "TF-01A",
+    "footprint": "TF-SMD_TF-01A",
+    "nets": {
+      "1": "SD_D2",
+      "2": "SD_CS",
+      "3": "SD_MOSI",
+      "4": "3V3",
+      "5": "SD_CLK",
+      "6": "GND",
+      "7": "SD_MISO",
+      "8": "SD_D1",
+      "9": "SD_CD",
+      "10": "GND",
+      "11": "GND",
+      "12": "GND",
+      "13": "GND"
+    },
+    "note": "microSD SPI2, metal shell grounded",
+    "dnp": false,
+    "uid": "gge61"
+  },
+  "R21": {
+    "lcsc": "C23345",
+    "value": "22Ω",
+    "mpn": "0603WAF220JT5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "SD_SCK",
+      "2": "SD_CLK"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge62"
+  },
+  "R22": {
+    "lcsc": "C25819",
+    "value": "47kΩ",
+    "mpn": "0603WAF4702T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "SD_CS"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge63"
+  },
+  "R23": {
+    "lcsc": "C25819",
+    "value": "47kΩ",
+    "mpn": "0603WAF4702T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "SD_MOSI"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge64"
+  },
+  "R24": {
+    "lcsc": "C25819",
+    "value": "47kΩ",
+    "mpn": "0603WAF4702T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "SD_MISO"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge65"
+  },
+  "R25": {
+    "lcsc": "C25819",
+    "value": "47kΩ",
+    "mpn": "0603WAF4702T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "SD_D1"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge66"
+  },
+  "R26": {
+    "lcsc": "C25819",
+    "value": "47kΩ",
+    "mpn": "0603WAF4702T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "SD_D2"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge67"
+  },
+  "R27": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "SD_CD"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge68"
+  },
+  "C25": {
+    "lcsc": "C45783",
+    "value": "22uF",
+    "mpn": "CL21A226MAQNNNE",
+    "footprint": "C0805",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge69"
+  },
+  "C26": {
+    "lcsc": "C14663",
+    "value": "100nF",
+    "mpn": "CC0603KRX7R9BB104",
+    "footprint": "C0603",
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge70"
+  },
+  "SW3": {
+    "lcsc": "C720477",
+    "value": "TS-1088-AR02016",
+    "mpn": "TS-1088-AR02016",
+    "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+    "nets": {
+      "1": "KEY_REC",
+      "2": "GND"
+    },
+    "note": "Capture or confirm",
+    "dnp": false,
+    "uid": "gge71"
+  },
+  "SW4": {
+    "lcsc": "C720477",
+    "value": "TS-1088-AR02016",
+    "mpn": "TS-1088-AR02016",
+    "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+    "nets": {
+      "1": "KEY_MODE",
+      "2": "GND"
+    },
+    "note": "Mode or context",
+    "dnp": false,
+    "uid": "gge72"
+  },
+  "R28": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "KEY_REC"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge73"
+  },
+  "R29": {
+    "lcsc": "C25804",
+    "value": "10kΩ",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "3V3",
+      "2": "KEY_MODE"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge74"
+  },
+  "R30": {
+    "lcsc": "C21190",
+    "value": "1kΩ",
+    "mpn": "0603WAF1001T5E",
+    "footprint": "R0603",
+    "nets": {
+      "1": "LED_REC",
+      "2": "REC_A"
+    },
+    "note": "",
+    "dnp": false,
+    "uid": "gge75"
+  },
+  "D2": {
+    "lcsc": "C72038",
+    "value": "19-213/Y2C-CQ2R2L/3T(CY)",
+    "mpn": "19-213/Y2C-CQ2R2L/3T(CY)",
+    "footprint": "LED0603-RD-YELLOW",
+    "nets": {
+      "1": "GND",
+      "2": "REC_A"
+    },
+    "note": "Recording / user status, amber",
+    "dnp": false,
+    "uid": "gge76"
+  }
+}
