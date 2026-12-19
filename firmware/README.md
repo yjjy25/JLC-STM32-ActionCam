@@ -32,3 +32,17 @@ python firmware/build.py
 - HSI 16 MHz 作为 PA8 的 XCLK，内核 96 MHz。软 SCCB 使用 PB10/PB11，模组须带上拉。PD11 只拉低或释放 RESET。DCMI 在 DMA2 Stream1 Channel1 上单次采集，预设 VSYNC 高有效、HREF 在高电平传送数据、PCLK 上升沿取样。采集逾时 750 ms。若 ID 正确但多次无帧，先用示波器核对信号，再按测量值尝试 `--vsync-high 0` 或 `--pclk-rising 0`，一次只改一个条件。
 - PC0 的 1:2 分压取自开关后的系统电源。电压估算依赖 VDDA 和阻值误差，可用 `--vdda-mv 3290` 等实测值校准。PC1 仅判断外部电源是否有效，不能推导充满状态。
 - 参考[微雪 OV2640](https://www.waveshare.com/wiki/OV2640_Camera_Board) 和 [OV2640 寄存器表](https://github.com/espressif/esp32-camera/tree/823cf9d4056e47a926a095d9f7a3a250a9ee99cd/sensors/private_include)。仅移植 Espressif 的传感器初始化表，删去无关模式并改为 STM32 闪存常量，寄存器定义源于 OpenMV。保留原始版权和 [Apache 2.0、MIT 许可](third_party/ov2640/)。CMSIS 启动文件和系统时钟文件由本机 STM32CubeF4 提供。
+
+## 存储卡与数据保护
+
+`card-probe` 为只读探测目标，串口报告 PD8 电平、是否识卡及空间门槛。用已备份的 4–32 GB SDHC 和 FAT32 分区，先验证空槽和插卡电平。默认插卡 PD8 为低，若实测相反则使用 `--inserted-level 1` 重编。驱动支持 SD v2 初始化，SPI2 在 375 kHz 识卡，数据阶段 12 MHz，封装和实际吞吐量均需上板测。无 exFAT、格式化或删旧片循环功能。首次统计空闲簇会扫描 FAT，大卡可能较慢。
+
+```sh
+python firmware/tests/card.py
+```
+
+本测试只在程序内存和构建目录下生成 8 MiB 的 FAT16 镜像，不访问物理盘。预期出现 `decoded 37/37 frames`。先运行媒体测试，再检查断卡后零写入、卡满预留、短写/错误处理、新建文件同名避让、无帧取消、重挂载。Python 另行逐簇读取双 FAT、旧文件和新照片，从镜像提取 AVI 进行解码。这里覆盖共享的 FatFs 与录制代码，未模拟 SPI 的电气时序。FAT32 仍须用实际卡验证。
+
+文件名格式 `TC000000.JPG`、`TC000001.AVI`，只允许新建。每 10 帧更新头并同步一次，剩余空间不足 160 KiB 就停止接收新帧，尽量为封尾保留空间。未装独立实时时钟，目录日期使用 2026-01-01 占位。若掉电、掉卡，先复制卡内数据，再检查或修复副本。
+
+文件系统为 STM32CubeF4 1.28.3 内的 [FatFs R0.12c](https://elm-chan.org/fsw/ff/)（ChaN，2017），保留 [ff.c 中的许可](third_party/fatfs/ff.c)。本项目自配 ffconf.h、固定宽度整数类型和 SPI2 块设备驱动。

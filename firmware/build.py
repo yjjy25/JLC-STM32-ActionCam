@@ -43,8 +43,8 @@ def build(target, sources):
         "-DVSYNC_HIGH=" + str(args.vsync_high), "-DPCLK_RISING=" + str(args.pclk_rising),
         "-DCARD_INSERTED_LEVEL=" + str(args.inserted_level), "-DVDDA_MV=" + str(args.vdda_mv),
         "-I" + str(cmsis/"Include"), "-I" + str(dev/"Include"),
-        "-Iinclude", "-Ithird_party/ov2640",
-        "src/board.c", "src/recorder.c", "src/camera.c", *sources,
+        "-Iinclude", "-Ithird_party/ov2640", "-Ithird_party/fatfs",
+        "src/board.c", "src/recorder.c", *sources,
         str(dev/"Source/Templates/system_stm32f4xx.c"), str(startup),
         "-Tf407.ld", "-Wl,--gc-sections,--print-memory-usage,-Map=" + base + ".map",
         "-nostdlib", "-Wl,--start-group", "-lc", "-lgcc", "-Wl,--end-group",
@@ -63,4 +63,7 @@ def build(target, sources):
 
 (ROOT/"build").mkdir(exist_ok=True)
 tool("gcc", "-dumpfullversion")
-build("sensor-probe", ["src/probe.c"])
+build("sensor-probe", ["src/probe.c", "src/camera.c"])
+
+SD = ["src/sd.c", "src/storage.c", "third_party/fatfs/ff.c"]
+build("card-probe", ["src/card_probe.c", *SD])

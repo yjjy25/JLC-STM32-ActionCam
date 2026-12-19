@@ -19,6 +19,6 @@ SECTIONS {
   .dma ALIGN(8) (NOLOAD) : { *(.dma*) } >SRAM
   _end = .;
   .ccm (NOLOAD) : { . = ALIGN(8); *(.ccm*) . = ALIGN(8); } >CCM
-  ASSERT(SIZEOF(.dma) == 96K, "unexpected DMA capture buffer size")
+  ASSERT(SIZEOF(.dma) == 0 || SIZEOF(.dma) == 96K, "unexpected DMA capture buffer size")
   ASSERT(_end + 12288 <= _estack, "need at least 12 KiB SRAM for stack")
 }
