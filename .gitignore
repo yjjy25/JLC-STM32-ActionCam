@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+*.log
+*.bak
+*.tmp
+*.lock
+.DS_Store
+Thumbs.db
+local/
