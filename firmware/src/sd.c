@@ -1,6 +1,12 @@
 /* SPI2 SD v2, 512-byte logical sectors. No formatting or erase command. */
 #include "board.h"
 #include "diskio.h"
+#ifdef TRAIL_APP
+#include "app.h"
+#define media_present app_card
+#else
+#define media_present card_present
+#endif
 
 static bool online, high_capacity, fault;
 static void rate(uint32_t prescaler) {
@@ -22,7 +28,7 @@ static bool ready(uint32_t limit) {
     uint32_t t=now();
     do {
         uint8_t b=read8();
-        if (!card_present() || fault) return false;
+        if (!media_present() || fault) return false;
         if (b==0xff) return true;
     } while (now()-t<limit);
     return false;
@@ -46,11 +52,11 @@ static uint8_t command(uint8_t cmd,uint32_t arg) {
 }
 DSTATUS disk_status(BYTE drv) {
     if (drv) return STA_NOINIT;
-    if (!card_present()) { online=false; return STA_NODISK|STA_NOINIT; }
+    if (!media_present()) { online=false; return STA_NODISK|STA_NOINIT; }
     return online && !fault ? 0 : STA_NOINIT;
 }
 DSTATUS disk_initialize(BYTE drv) {
-    if (drv || !card_present()) return disk_status(drv);
+    if (drv || !media_present()) return disk_status(drv);
     online=false; fault=false; high_capacity=false;
     gpio_mode(GPIOB,13,2,5); gpio_mode(GPIOB,14,2,5); gpio_mode(GPIOB,15,2,5);
     RCC->APB1RSTR|=RCC_APB1RSTR_SPI2RST;
@@ -60,7 +66,7 @@ DSTATUS disk_initialize(BYTE drv) {
     for (unsigned i=0;i<12;i++) read8();
     uint32_t t=now();
     while (command(0,0)!=1) {
-        if (fault || !card_present() || now()-t>200) goto end;
+        if (fault || !media_present() || now()-t>200) goto end;
         delay_ms(4);
     }
     if (command(8,0x1aa)!=1) goto end;
@@ -88,9 +94,9 @@ end:
 static uint32_t address(DWORD sector) { return high_capacity?sector:sector*512u; }
 static DRESULT done(bool ok) {
     deselect();
-    if (!ok || fault || !card_present()) {
+    if (!ok || fault || !media_present()) {
         online=false;
-        return card_present()?RES_ERROR:RES_NOTRDY;
+        return media_present()?RES_ERROR:RES_NOTRDY;
     }
     return RES_OK;
 }
@@ -103,7 +109,7 @@ DRESULT disk_read(BYTE drv,BYTE *buf,DWORD sector,UINT n) {
         uint32_t t=now();
         do {
             token=read8();
-            if (fault || !card_present() || now()-t>300) return done(false);
+            if (fault || !media_present() || now()-t>300) return done(false);
         } while (token==0xff);
         if (token!=0xfe) return done(false);
         for (unsigned i=0;i<512;i++) *buf++=read8();
@@ -125,7 +131,7 @@ DRESULT disk_write(BYTE drv,const BYTE *buf,DWORD sector,UINT n) {
         uint8_t response=read8();
         ok=(response&0x1f)==5 && ready(750);
     }
-    if (multi && card_present() && !fault) {
+    if (multi && media_present() && !fault) {
         if (!ready(750)) return done(false);
         transfer(0xfd);
         read8();

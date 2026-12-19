@@ -1,6 +1,12 @@
 #include "board.h"
 static volatile uint32_t tick;
-void SysTick_Handler(void) { ++tick; }
+void SysTick_Handler(void) {
+    ++tick;
+#ifdef TRAIL_APP
+    extern void app_irq(void);
+    app_irq();
+#endif
+}
 uint32_t now(void) { return tick; }
 void delay_ms(uint32_t ms) {
     uint32_t start=now();

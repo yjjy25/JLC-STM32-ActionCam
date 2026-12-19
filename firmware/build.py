@@ -5,6 +5,7 @@ import shutil
 import struct
 import subprocess
 from pathlib import Path
+from hexcheck import read_hex
 
 ROOT = Path(__file__).resolve().parent
 CUBE = Path.home() / "STM32Cube/Repository/STM32Cube_FW_F4_V1.28.3"
@@ -15,7 +16,10 @@ parser.add_argument("--vsync-high", type=int, choices=(0, 1), default=1)
 parser.add_argument("--pclk-rising", type=int, choices=(0, 1), default=1)
 parser.add_argument("--inserted-level", type=int, choices=(0, 1), default=0)
 parser.add_argument("--vdda-mv", type=int, default=3300)
+parser.add_argument("--package", action="store_true", help="Refresh the checked-in default images")
 args = parser.parse_args()
+if args.package and (args.vsync_high, args.pclk_rising, args.inserted_level, args.vdda_mv) != (1,1,0,3300):
+    parser.error("Only publish default pin polarity and VDDA builds")
 if not 3000 <= args.vdda_mv <= 3600:
     parser.error("VDDA calibration must be in 3000..3600 mV")
 cmsis = args.cube.resolve() / "Drivers/CMSIS"
@@ -55,10 +59,22 @@ def build(target, sources):
     for fmt, ext in [("ihex", ".hex"), ("binary", ".bin")]:
         tool("objcopy", "-O", fmt, base + ".elf", base + ext)
     raw = (ROOT/(base+".bin")).read_bytes()
+    if read_hex(ROOT/(base+".hex")) != raw:
+        raise SystemExit("Intel HEX differs from BIN")
     sp, reset = struct.unpack_from("<II", raw)
     if sp != 0x20020000 or not (0x08000001 <= reset < 0x08000000+len(raw)) or not reset & 1:
         raise SystemExit("Invalid startup vectors")
-    print(f"PASS {target}: SP=0x{sp:08x}, Reset=0x{reset:08x}, Flash={len(raw)} bytes", flush=True)
+    if args.package:
+        path = ROOT.parent/"outputs"/"firmware"
+        path.mkdir(parents=True, exist_ok=True)
+        compact = f"build/{target}-release.elf"
+        tool("objcopy", "--strip-debug", base+".elf", compact)
+        tool("objcopy", "-O", "binary", compact, compact+".bin")
+        if (ROOT/(compact+".bin")).read_bytes() != raw:
+            raise SystemExit("Packaging changed the flash image")
+        shutil.copyfile(ROOT/compact, path/(target+".elf"))
+        shutil.copyfile(ROOT/(base+".hex"), path/(target+".hex"))
+    print(f"PASS {target}: SP=0x{sp:08x}, Reset=0x{reset:08x}, HEX=BIN {len(raw)} bytes", flush=True)
 
 
 (ROOT/"build").mkdir(exist_ok=True)
@@ -69,3 +85,4 @@ SD = ["src/sd.c", "src/storage.c", "third_party/fatfs/ff.c"]
 build("card-probe", ["src/card_probe.c", *SD])
 LCD = ["-Ithird_party/tjpgd", "src/lcd.c", "src/view.c", "third_party/tjpgd/tjpgd.c"]
 build("view-probe", ["-DWITH_VIEW", "src/probe.c", "src/camera.c", *LCD])
+build("trail407", ["-DTRAIL_APP", "src/main.c", "src/app.c", "src/camera.c", *SD, *LCD])

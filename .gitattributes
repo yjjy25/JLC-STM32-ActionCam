@@ -9,3 +9,7 @@
 *.png binary
 *.step -text
 *.csv -text
+*.elf binary
+*.hex -text
+*.stl binary
+*.avi binary
