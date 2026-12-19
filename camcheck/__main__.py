@@ -7,6 +7,7 @@ from xml.etree.ElementTree import ParseError
 from .pins import inspect, read_io
 from pathlib import Path
 
+from .netlist import audit
 from .power import evaluate, report
 
 
@@ -20,6 +21,11 @@ def main(argv=None):
     pins = actions.add_parser("pins", help="check the selected STM32F407VE routes")
     pins.add_argument("--csv", type=Path, default=Path("design/io.csv"))
     pins.add_argument("--xml", type=Path, help="optional ST open pin data XML")
+    nets = actions.add_parser("nets", help="compare a JLCEDA Protel2 export with design intent")
+    nets.add_argument("--board", type=Path, default=Path("design/board.json"))
+    nets.add_argument("--sch", type=Path, default=Path("outputs/schematic.net"))
+    nets.add_argument("--pcb", type=Path)
+    nets.add_argument("--io", type=Path, default=Path("design/io.csv"))
     args = parser.parse_args(argv)
     try:
         if args.action == "power":
@@ -27,6 +33,8 @@ def main(argv=None):
             result = report(evaluate(profile, args.cell_v, args.extra_peak_ma))
         elif args.action == "pins":
             result = inspect(read_io(args.csv), args.xml)
+        elif args.action == "nets":
+            result = audit(args.board, args.sch, args.pcb, read_io(args.io))
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["state"] == "PASS" else 1
     except (ParseError, ValueError, KeyError, TypeError, OSError, AttributeError, OverflowError) as exc:
