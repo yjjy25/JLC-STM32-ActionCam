@@ -2,6 +2,8 @@ __pycache__/
 *.py[cod]
 .venv/
 build/
+tmp/
+media/v3_audio_debug.wav
 *.log
 *.bak
 *.tmp
