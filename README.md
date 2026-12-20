@@ -2,9 +2,17 @@
 
 #嘉立创EDA AI生态热身赛
 
+**参赛统一话题：`#嘉立创EDA AI生态热身赛`**
+
+GitHub 仓库的 README、项目演示视频的发布标题或简介都完整保留上面的统一话题。提交时同时提供中文 README、目标验收表、真实开发记录和可复现命令，方便评审按同一任务卡复核。
+
 想用一块单片机、一颗摄像头和一节小锂电，做一台骑行时能装进口袋、回家能取出存储卡看记录的相机。这里把做板过程中最容易出错的供电、引脚和网表校验做成可重复运行的工具，供改板和打样前复核。
 
 **立项状态**　新工程开发中。尚未打样、上电或拍摄。拟用于工具生态赛道，命令行工具独立运行，无需模型密钥。前置练习为 [555 呼吸灯](https://github.com/yjjy25/JLC-555-Breathe)。
+
+**[观看 TRAIL 407 设计过程 v4（1 分 57.9 秒）](media/TRAIL407-R1-camera-v4.mp4)** · [12 张关键帧](media/TRAIL407-R1-camera-v4-preview.jpg) · [中文字幕](media/TRAIL407-R1-camera-v4.srt) · [章节与验证说明](media/README.md)
+
+视频从嘉立创专业版的三页原理图开始，展示六次布线记录、DRC、制造文件和固件回放。片中的主板和托架为三维预览，取景与录像来自电脑离线测试。
 
 ## 设计边界
 
@@ -22,7 +30,7 @@
 | 相机原理图 | 可编辑工程、器件编号、接口依据和逐脚复查 | 三页已核对，原理图 DRC 0 项 |
 | PCB | 工程重开后导出网络、飞线、DRC 和制造资料 | 重开后飞线 0、DRC 0，[打样资料](outputs/manufacturing/)已导出 |
 | 固件 | 交叉编译及离线记录回放检查 | HEX/BIN 构建与 603 帧离线回放通过 |
-| 视频 | 项目介绍、真实操作、异常案例、核验结果和复现步骤 | v2 已完成，2 分 54 秒 |
+| 视频 | 嘉立创工程画面、分步布线、制造资料、固件回放和异常案例 | [v4 已完成](media/TRAIL407-R1-camera-v4.mp4)，10 章，1080p / 30 fps |
 | 样机 | 实测安全充电、启动、拍摄、录像、回读、温升与续航 | 待实物 |
 
 [活动页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) · [过程分享活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem/share)
@@ -51,6 +59,53 @@ python -m unittest discover -s tests -v
 可复制并修改 [预算配置](design/power.json)，通过 `--profile 文件名` 指定。每项负载按平均、峰值两个 mA 数填写。各负载、可用容量比例、效率、0.8 A 放电和 0.3 A 充电门槛均为设计假设。电池允许值须查供应商规格。3.7 Wh × 80% × 90% ÷ 0.693 W 得到满电使用约 3.84 小时的情景估算。改变电压仅计算瞬时电流和低电告警，runtime_h 始终指满电预算。充电损耗仅按线性恒流压差估算，未计并发系统供电、热调节或预充。
 
 [TI BQ24074](https://www.ti.com/lit/ds/symlink/bq24074.pdf) 的 3.57 kΩ ISET 对应典型 249 mA，按 975 AΩ 和 −1% 电阻计算的上沿约 276 mA。[TPS63001](https://www.ti.com/lit/ds/symlink/tps63001.pdf) 提供固定 3.3 V 升降压。核验通过只表示符合配置内的筛选条件。
+
+### AI 复刻与跨模型核验
+
+核心核验器只依赖 Python 标准库，模型只负责返回一个 JSON 计划，物理脚号、网表、制造包和电源结论由本地代码重新计算。这样可替换不同厂商的 API，不把模型生成的代码直接执行，也不把密钥、原始思考或事件流写入仓库。
+
+先运行三个离线复现样例。它们来自已实际调用的 DeepSeek、千问和 GLM，答案内容不含密钥。
+
+```sh
+python -m camcheck reproduce --answer examples/model-plans/deepseek-v4.1-flash-1214.json --out build/reproduce-deepseek
+python -m camcheck reproduce --answer examples/model-plans/qwen4-35b-a3b.json --out build/reproduce-qwen
+python -m camcheck reproduce --answer examples/model-plans/glm-5.4.json --out build/reproduce-glm
+```
+
+三个命令都应返回 `PASS`，并写出 `io.csv`、`plan.json` 和 `verification.json`。联网调用已配置的 DSH provider 时使用同一任务卡，命令会逐模型保存摘要并拒绝重复覆盖输出目录。
+
+```sh
+python tools/dsh_reproduce.py --provider qianwen \
+  --model deepseek-v4.1-flash-1214 --model qwen4-35b-a3b --model glm-5.4 \
+  --out build/model-check/verified
+```
+
+本项目当前实际通过的是这三个模型，暂不包含 MiniMax。复核已确认三份计划相同，38 路接线、J2 极性、R7 留空、3.3 V 截止门槛和三种电源工况均通过本地检查。联网调用会消耗 API 额度，后续复核优先使用上面的离线样例。
+
+### 评审材料与 GitHub 交付
+
+评审关注实际复现、同一任务下的正确性、嘉立创 EDA 接入深度、可靠性和可维护性。仓库保留从项目早期开始的真实 Git 提交记录，不能在截止日前只上传成品。当前历史包含原理图、PCB、制造包、固件、测试和视频等连续提交，提交哈希和日期可用 `git log --date=iso-strict` 检查。
+
+[GitHub 与活动页面提交草稿](docs/SUBMISSION.md) 已整理好标题、简介、复现入口和提交前检查项。
+
+生成本地评审清单。它会先运行全部测试，再记录真实提交历史和三个模型的验证摘要。清单不保存原始模型回复、密钥或思考内容。
+
+```sh
+python tools/review_pack.py \
+  --models-dir build/model-check/verified \
+  --out build/review/review-manifest.json
+```
+
+提交前逐项检查以下内容。
+
+- README 中完整保留 `#嘉立创EDA AI生态热身赛`
+- 视频发布标题或简介中完整保留同一话题
+- 中文 README、目标验收表、安装步骤和预期输出齐全
+- 至少三个可运行测试样例能在干净环境中复现
+- 真实连续的 Git commit 或 PR 记录仍在仓库历史中
+- 视频、工程文件、代码、测试记录和已知限制互相对应
+
+这里的 `PASS` 只表示电脑离线模型和 EDA 核验通过，尚不代表实体板已经上电、充电、拍摄或完成续航测试。
 
 
 ### STM32 引脚检查
@@ -102,6 +157,7 @@ python -m unittest discover -s tests -p test_fab.py -v
 - [固件构建与操作说明](firmware/README.md)
 - [默认构建 HEX、ELF 与独立自检目标](outputs/firmware/)
 - [803040 电池托架与复现说明](mechanical/README.md)
+- [相机设计与离线验证 v4](media/TRAIL407-R1-camera-v4.mp4) · [纯旁白](media/v4/voice-only.m4a) · [嘉立创原始截图](outputs/eda-capture-v4/) · [成片核验报告](media/v4/verification.json)
 - [嘉立创实录快节奏版 v3](media/TRAIL407-R1-camera-v3.mp4) · [字幕](media/TRAIL407-R1-camera-v3.srt)
 - [从 0 到 1 的过程视频 v2](media/TRAIL407-R1-process-v2.mp4) · [字幕](media/TRAIL407-R1-process-v2.srt)
 

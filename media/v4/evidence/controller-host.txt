@@ -1,0 +1,8 @@
+PASS thumbnail decoder, QVGA + VGA, truncated inputs rejected
+PASS QVGA LCD 160x80, image 104x78, max row MAE=8.40, mean error=3.90/255
+PASS VGA LCD 160x80, image 104x78, max row MAE=4.59, mean error=3.97/255
+PASS boot hold, bounce, REC once, MODE short/long
+PASS photo=34253 bytes, 603 frames split 600+3, millis wrap, REC stop
+PASS low SYS closes indexed file, 3.5 V + manual MODE required for retry
+PASS 3 timeouts, removal during capture, no automatic restart, standby
+PASS nearly full card retains readable indexed frames

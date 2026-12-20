@@ -1,0 +1,47 @@
+[
+ {
+  "offset": 990000,
+  "duration": 3431250,
+  "text": "模拟"
+ },
+ {
+  "offset": 4544160,
+  "duration": 4166660,
+  "text": "低压"
+ },
+ {
+  "offset": 11039160,
+  "duration": 4166660,
+  "text": "程序"
+ },
+ {
+  "offset": 15450830,
+  "duration": 3676660,
+  "text": "尝试"
+ },
+ {
+  "offset": 19250000,
+  "duration": 5269580,
+  "text": "收尾"
+ },
+ {
+  "offset": 30024580,
+  "duration": 2818750,
+  "text": "模拟"
+ },
+ {
+  "offset": 32965830,
+  "duration": 4902080,
+  "text": "拔卡"
+ },
+ {
+  "offset": 40441250,
+  "duration": 3063750,
+  "text": "立即"
+ },
+ {
+  "offset": 43627500,
+  "duration": 5147080,
+  "text": "停写"
+ }
+]

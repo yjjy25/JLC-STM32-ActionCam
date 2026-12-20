@@ -3,13 +3,13 @@
 import argparse
 import json
 import sys
-from xml.etree.ElementTree import ParseError
-from .pins import inspect, read_io
 from pathlib import Path
-
+from xml.etree.ElementTree import ParseError
 from zipfile import BadZipFile
-from . import fab
+
+from . import fab, reproduce
 from .netlist import audit
+from .pins import inspect, read_io
 from .power import evaluate, report
 
 
@@ -31,15 +31,42 @@ def main(argv=None):
     cam = actions.add_parser("fab", help="audit R1 placement, CAM, drill and probe exports")
     cam.add_argument("--dir", type=Path, default=Path("outputs/manufacturing"))
     cam.add_argument("--board", type=Path, default=Path("design/board.json"))
-    prepare = actions.add_parser("prepare", help="derive an R1 assembly package from native exports")
+    prepare = actions.add_parser(
+        "prepare", help="derive an R1 assembly package from native exports"
+    )
     prepare.add_argument("gerber", type=Path)
     prepare.add_argument("bom", type=Path)
     prepare.add_argument("positions", type=Path)
     prepare.add_argument("destination", type=Path, help="new directory")
     prepare.add_argument("--board", type=Path, default=Path("design/board.json"))
+    replica = actions.add_parser(
+        "reproduce", help="rebuild the R1 IO table from a model answer, offline"
+    )
+    source = replica.add_mutually_exclusive_group(required=True)
+    source.add_argument(
+        "--prompt", action="store_true", help="print the model-neutral task in UTF-8"
+    )
+    source.add_argument("--answer", help="UTF-8 JSON answer file or - for stdin")
+    replica.add_argument(
+        "--out", type=Path, help="new folder for a verified plan, IO table and report"
+    )
     args = parser.parse_args(argv)
     try:
-        if args.action == "power":
+        if args.action == "reproduce":
+            if hasattr(sys.stdout, "reconfigure"):
+                sys.stdout.reconfigure(encoding="utf-8")
+            if args.prompt:
+                if args.out:
+                    replica.error("--out requires --answer")
+                print(reproduce.prompt())
+                return 0
+            if args.answer == "-":
+                text = reproduce.read_answer(sys.stdin.buffer)
+            else:
+                with Path(args.answer).open("rb") as f:
+                    text = reproduce.read_answer(f)
+            result = reproduce.reproduce(text, args.out)
+        elif args.action == "power":
             profile = json.loads(args.profile.read_text(encoding="utf-8-sig"))
             result = report(evaluate(profile, args.cell_v, args.extra_peak_ma))
         elif args.action == "pins":
@@ -47,12 +74,28 @@ def main(argv=None):
         elif args.action == "fab":
             result = fab.audit(args.dir, args.board)
         elif args.action == "prepare":
-            result = fab.prepare(args.gerber, args.bom, args.positions, args.destination, args.board)
+            result = fab.prepare(
+                args.gerber, args.bom, args.positions, args.destination, args.board
+            )
         elif args.action == "nets":
             result = audit(args.board, args.sch, args.pcb, read_io(args.io))
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["state"] == "PASS" else 1
-    except (ParseError, BadZipFile, IndexError, ValueError, KeyError, TypeError, OSError, AttributeError, OverflowError) as exc:
+    except (
+        ParseError,
+        BadZipFile,
+        IndexError,
+        ValueError,
+        KeyError,
+        TypeError,
+        OSError,
+        AttributeError,
+        OverflowError,
+        RecursionError,
+    ) as exc:
+        if args.action == "reproduce":
+            print(json.dumps({"state": "INVALID", "issues": [str(exc)]}, ensure_ascii=False))
+            return 2
         print(f"invalid input: {exc}", file=sys.stderr)
         return 2
 

@@ -1,0 +1,29 @@
+15.2.1
+Memory region         Used Size  Region Size  %age Used
+           FLASH:        4176 B       512 KB      0.80%
+            SRAM:       98320 B       128 KB     75.01%
+             CCM:           0 B        64 KB      0.00%
+   text	   data	    bss	    dec	    hex	filename
+   4172	      4	  98312	 102488	  19058	build/sensor-probe.elf
+PASS sensor-probe: SP=0x20020000, Reset=0x08000cd5, HEX=BIN 4176 bytes
+Memory region         Used Size  Region Size  %age Used
+           FLASH:        4648 B       512 KB      0.89%
+            SRAM:        3020 B       128 KB      2.30%
+             CCM:           0 B        64 KB      0.00%
+   text	   data	    bss	    dec	    hex	filename
+   4644	      4	   3016	   7664	   1df0	build/card-probe.elf
+PASS card-probe: SP=0x20020000, Reset=0x0800104d, HEX=BIN 4648 bytes
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       11292 B       512 KB      2.15%
+            SRAM:       98320 B       128 KB     75.01%
+             CCM:         31 KB        64 KB     48.44%
+   text	   data	    bss	    dec	    hex	filename
+  11262	      4	 130056	 141322	  2280a	build/view-probe.elf
+PASS view-probe: SP=0x20020000, Reset=0x08002075, HEX=BIN 11292 bytes
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       22148 B       512 KB      4.22%
+            SRAM:      101928 B       128 KB     77.76%
+             CCM:         31 KB        64 KB     48.44%
+   text	   data	    bss	    dec	    hex	filename
+  22118	      4	 133668	 155790	  2608e	build/trail407.elf
+PASS trail407: SP=0x20020000, Reset=0x080045b1, HEX=BIN 22148 bytes

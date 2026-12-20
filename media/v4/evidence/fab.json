@@ -1,0 +1,11 @@
+{
+  "state": "PASS",
+  "pads": 331,
+  "parts": 76,
+  "fitted": 71,
+  "placement": 69,
+  "vias": 133,
+  "plated_holes": 178,
+  "non_plated_holes": 8,
+  "issues": []
+}

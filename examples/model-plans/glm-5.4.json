@@ -1,0 +1,53 @@
+{
+  "pins": {
+    "BOOT1": "PB2",
+    "CAM_RST": "PD11",
+    "D0": "PC6",
+    "D1": "PC7",
+    "D2": "PC8",
+    "D3": "PC9",
+    "D4": "PC11",
+    "D5": "PB6",
+    "D6": "PB8",
+    "D7": "PB9",
+    "HREF": "PA4",
+    "KEY_MODE": "PD15",
+    "KEY_REC": "PD14",
+    "LCD_BL": "PB0",
+    "LCD_CS": "PA3",
+    "LCD_DC": "PA1",
+    "LCD_MOSI": "PA7",
+    "LCD_RST": "PA0",
+    "LCD_SCK": "PA5",
+    "LED_REC": "PD13",
+    "MCO": "PA8",
+    "MIC_CK": "PC10",
+    "MIC_SD": "PC12",
+    "MIC_WS": "PA15",
+    "PCLK": "PA6",
+    "PG_N": "PC1",
+    "SD_CD": "PD8",
+    "SD_CS": "PB12",
+    "SD_MISO": "PB14",
+    "SD_MOSI": "PB15",
+    "SD_SCK": "PB13",
+    "SIOC": "PB10",
+    "SIOD": "PB11",
+    "SWCLK": "PA14",
+    "SWDIO": "PA13",
+    "SYS_SENSE": "PC0",
+    "TX": "PA2",
+    "VSYNC": "PB7"
+  },
+  "j2": [
+    "BAT",
+    "GND"
+  ],
+  "r7": "DNP",
+  "cutoff_v": 3.3,
+  "power": {
+    "nominal": "PASS",
+    "low": "HOLD",
+    "burst": "HOLD"
+  }
+}

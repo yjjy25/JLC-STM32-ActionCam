@@ -1,0 +1,35 @@
+{
+  "volume": "simulated FAT16",
+  "fat_copies_match": true,
+  "distinct_clusters": 11936,
+  "files": {
+    "TC000000.JPG": {
+      "bytes": 34253
+    },
+    "TC000001.AVI": {
+      "bytes": 6045832,
+      "indexed": 600,
+      "decoded": 600
+    },
+    "TC000002.AVI": {
+      "bytes": 30460,
+      "indexed": 3,
+      "decoded": 3
+    }
+  },
+  "sensor": "repeated QVGA fixture for 603 frames",
+  "chart": {
+    "frames": 75,
+    "buffer": [
+      160,
+      80
+    ],
+    "image": [
+      104,
+      78
+    ],
+    "each_pixel_once": true,
+    "max_frame_mae": 3.0687,
+    "mean_mae": 3.0611
+  }
+}

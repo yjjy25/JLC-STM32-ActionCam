@@ -1,0 +1,486 @@
+{
+  "sha256": {
+    "TRAIL407-R1-camera-v4.mp4": "a80bd9ce1a05c4aa4bacefbb2b4c6c025bacbd30e8323159828177e7735aec99",
+    "TRAIL407-R1-camera-v4.srt": "b9d777c553620621bcc6f80480f15cf2434516826466de84d71c8973b96c1e1b"
+  },
+  "size_bytes": 34145238,
+  "video": {
+    "duration_s": 117.9,
+    "decoded_frames": 3537,
+    "monotonic_pts": true,
+    "frame_rate": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "codec": "H.264 / yuv420p",
+    "color": "BT.709 / limited range",
+    "audio": "AAC-LC / stereo / 48000",
+    "min_luma_sd": 24.96,
+    "subtitles": 38,
+    "max_caption_mae": 0.395,
+    "max_caption_ink_mae": 1.509,
+    "window_frames_checked": 721,
+    "routing_frames_checked": 355,
+    "captures": {
+      "3D-quarter": {
+        "frames": 67,
+        "max_mae_all_top_bottom_left_right": [
+          0.217,
+          0.198,
+          0.132,
+          1.162,
+          0.101
+        ]
+      },
+      "P1": {
+        "frames": 97,
+        "max_mae_all_top_bottom_left_right": [
+          0.826,
+          0.226,
+          0.212,
+          1.654,
+          0.118
+        ]
+      },
+      "P2": {
+        "frames": 107,
+        "max_mae_all_top_bottom_left_right": [
+          0.609,
+          0.201,
+          0.145,
+          0.155,
+          0.087
+        ]
+      },
+      "P3": {
+        "frames": 129,
+        "max_mae_all_top_bottom_left_right": [
+          1.114,
+          0.325,
+          0.204,
+          0.236,
+          0.175
+        ]
+      },
+      "PCB": {
+        "frames": 78,
+        "max_mae_all_top_bottom_left_right": [
+          2.912,
+          0.226,
+          0.19,
+          0.152,
+          0.192
+        ]
+      },
+      "3D-top": {
+        "frames": 74,
+        "max_mae_all_top_bottom_left_right": [
+          0.524,
+          0.236,
+          0.165,
+          0.139,
+          0.106
+        ]
+      },
+      "PCB-DRC": {
+        "frames": 116,
+        "max_mae_all_top_bottom_left_right": [
+          1.491,
+          0.226,
+          0.127,
+          2.05,
+          0.103
+        ]
+      },
+      "3D-rear": {
+        "frames": 53,
+        "max_mae_all_top_bottom_left_right": [
+          0.181,
+          0.222,
+          0.084,
+          0.157,
+          0.068
+        ]
+      },
+      "01-layout": {
+        "frames": 100,
+        "max_mae_all_top_bottom_left_right": [
+          1.263,
+          2.427,
+          0.196,
+          0.314,
+          0.177
+        ]
+      },
+      "02-power": {
+        "frames": 102,
+        "max_mae_all_top_bottom_left_right": [
+          0.394,
+          0.37,
+          0.197,
+          0.314,
+          0.177
+        ]
+      },
+      "03-DCMI": {
+        "frames": 37,
+        "max_mae_all_top_bottom_left_right": [
+          0.3,
+          0.334,
+          0.197,
+          0.314,
+          0.176
+        ]
+      },
+      "04-SPI2": {
+        "frames": 35,
+        "max_mae_all_top_bottom_left_right": [
+          0.326,
+          0.335,
+          0.199,
+          0.315,
+          0.177
+        ]
+      },
+      "05-control": {
+        "frames": 42,
+        "max_mae_all_top_bottom_left_right": [
+          0.307,
+          0.335,
+          0.199,
+          0.315,
+          0.177
+        ]
+      },
+      "06-routed": {
+        "frames": 39,
+        "max_mae_all_top_bottom_left_right": [
+          0.308,
+          0.334,
+          0.198,
+          0.314,
+          0.177
+        ]
+      }
+    },
+    "chapters": [
+      {
+        "start_s": 0.0,
+        "title": "自制骑行相机"
+      },
+      {
+        "start_s": 8.53333,
+        "title": "P1 供电与充电保护"
+      },
+      {
+        "start_s": 23.66667,
+        "title": "P2 主控引脚"
+      },
+      {
+        "start_s": 34.13333,
+        "title": "P3 影像与存储"
+      },
+      {
+        "start_s": 48.16667,
+        "title": "PCB 布局与布线"
+      },
+      {
+        "start_s": 65.06667,
+        "title": "设计规则与正反面"
+      },
+      {
+        "start_s": 73.33333,
+        "title": "网表和制造资料"
+      },
+      {
+        "start_s": 84.73333,
+        "title": "固件构建与取景回放"
+      },
+      {
+        "start_s": 94.8,
+        "title": "虚拟卡分段和故障模拟"
+      },
+      {
+        "start_s": 105.83333,
+        "title": "托架试装与样机计划"
+      }
+    ]
+  },
+  "audio": {
+    "stereo_samples": 5659200,
+    "aac_tail_padding": 0,
+    "integrated_lufs": -16.04,
+    "true_peak_dbtp": -3.05,
+    "lra_lu": 1.4,
+    "voice_lufs": -16.07,
+    "bed_lufs": -33.04,
+    "minimum_gap_ms": 266.94,
+    "maximum_abs_lag_samples": 0,
+    "minimum_match": 0.98184,
+    "minimum_voice_only_match": 0.99991,
+    "tail_ms": 927.48,
+    "clips": [
+      {
+        "clip": "inspire",
+        "sample0": 20800,
+        "length": 159716,
+        "gap_ms": 433.33,
+        "lag_samples": 0,
+        "match": 0.99236,
+        "voice_only_match": 0.99998,
+        "edge_match": 0.99229
+      },
+      {
+        "clip": "idea",
+        "sample0": 193600,
+        "length": 206448,
+        "gap_ms": 272.58,
+        "lag_samples": 0,
+        "match": 0.98787,
+        "voice_only_match": 0.99998,
+        "edge_match": 0.99034
+      },
+      {
+        "clip": "tree",
+        "sample0": 417600,
+        "length": 140157,
+        "gap_ms": 365.67,
+        "lag_samples": 0,
+        "match": 0.98641,
+        "voice_only_match": 0.99995,
+        "edge_match": 0.98536
+      },
+      {
+        "clip": "input",
+        "sample0": 571200,
+        "length": 131366,
+        "gap_ms": 280.06,
+        "lag_samples": 0,
+        "match": 0.98753,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.98493
+      },
+      {
+        "clip": "supply",
+        "sample0": 716800,
+        "length": 211184,
+        "gap_ms": 296.54,
+        "lag_samples": 0,
+        "match": 0.98898,
+        "voice_only_match": 0.99995,
+        "edge_match": 0.93651
+      },
+      {
+        "clip": "open",
+        "sample0": 940800,
+        "length": 186790,
+        "gap_ms": 267.0,
+        "lag_samples": 0,
+        "match": 0.98633,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.98442
+      },
+      {
+        "clip": "mcu",
+        "sample0": 1144000,
+        "length": 155409,
+        "gap_ms": 341.88,
+        "lag_samples": 0,
+        "match": 0.98715,
+        "voice_only_match": 0.99997,
+        "edge_match": 0.99578
+      },
+      {
+        "clip": "pins",
+        "sample0": 1313600,
+        "length": 316489,
+        "gap_ms": 295.65,
+        "lag_samples": 0,
+        "match": 0.98554,
+        "voice_only_match": 0.99994,
+        "edge_match": 0.95868
+      },
+      {
+        "clip": "periph",
+        "sample0": 1646400,
+        "length": 191987,
+        "gap_ms": 339.81,
+        "lag_samples": 0,
+        "match": 0.98472,
+        "voice_only_match": 0.99994,
+        "edge_match": 0.98177
+      },
+      {
+        "clip": "data",
+        "sample0": 1851200,
+        "length": 278305,
+        "gap_ms": 266.94,
+        "lag_samples": 0,
+        "match": 0.98252,
+        "voice_only_match": 0.99995,
+        "edge_match": 0.97097
+      },
+      {
+        "clip": "keys",
+        "sample0": 2142400,
+        "length": 160644,
+        "gap_ms": 268.65,
+        "lag_samples": 0,
+        "match": 0.98753,
+        "voice_only_match": 0.99998,
+        "edge_match": 0.99738
+      },
+      {
+        "clip": "size",
+        "sample0": 2320000,
+        "length": 227330,
+        "gap_ms": 353.25,
+        "lag_samples": 0,
+        "match": 0.98701,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.99486
+      },
+      {
+        "clip": "rats",
+        "sample0": 2561600,
+        "length": 146874,
+        "gap_ms": 297.29,
+        "lag_samples": 0,
+        "match": 0.98462,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.96904
+      },
+      {
+        "clip": "power",
+        "sample0": 2721600,
+        "length": 150309,
+        "gap_ms": 273.46,
+        "lag_samples": 0,
+        "match": 0.98633,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.9833
+      },
+      {
+        "clip": "routes",
+        "sample0": 2884800,
+        "length": 229261,
+        "gap_ms": 268.56,
+        "lag_samples": 0,
+        "match": 0.98448,
+        "voice_only_match": 0.99995,
+        "edge_match": 0.93732
+      },
+      {
+        "clip": "drc",
+        "sample0": 3131200,
+        "length": 168959,
+        "gap_ms": 357.06,
+        "lag_samples": 0,
+        "match": 0.99088,
+        "voice_only_match": 0.99998,
+        "edge_match": 0.99556
+      },
+      {
+        "clip": "faces",
+        "sample0": 3316800,
+        "length": 195723,
+        "gap_ms": 346.69,
+        "lag_samples": 0,
+        "match": 0.98602,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.9647
+      },
+      {
+        "clip": "nets",
+        "sample0": 3526400,
+        "length": 190759,
+        "gap_ms": 289.1,
+        "lag_samples": 0,
+        "match": 0.98601,
+        "voice_only_match": 0.99999,
+        "edge_match": 0.94601
+      },
+      {
+        "clip": "export",
+        "sample0": 3731200,
+        "length": 157996,
+        "gap_ms": 292.52,
+        "lag_samples": 0,
+        "match": 0.99163,
+        "voice_only_match": 0.99998,
+        "edge_match": 0.99568
+      },
+      {
+        "clip": "fab",
+        "sample0": 3902400,
+        "length": 156557,
+        "gap_ms": 275.08,
+        "lag_samples": 0,
+        "match": 0.9856,
+        "voice_only_match": 0.99997,
+        "edge_match": 0.9775
+      },
+      {
+        "clip": "firmware",
+        "sample0": 4075200,
+        "length": 171633,
+        "gap_ms": 338.4,
+        "lag_samples": 0,
+        "match": 0.98601,
+        "voice_only_match": 0.99991,
+        "edge_match": 0.98826
+      },
+      {
+        "clip": "chart",
+        "sample0": 4260800,
+        "length": 282957,
+        "gap_ms": 290.98,
+        "lag_samples": 0,
+        "match": 0.98184,
+        "voice_only_match": 0.99997,
+        "edge_match": 0.98962
+      },
+      {
+        "clip": "card",
+        "sample0": 4556800,
+        "length": 270029,
+        "gap_ms": 271.73,
+        "lag_samples": 0,
+        "match": 0.98679,
+        "voice_only_match": 0.99997,
+        "edge_match": 0.96261
+      },
+      {
+        "clip": "fault",
+        "sample0": 4840000,
+        "length": 231950,
+        "gap_ms": 274.4,
+        "lag_samples": 0,
+        "match": 0.98505,
+        "voice_only_match": 0.99996,
+        "edge_match": 0.97752
+      },
+      {
+        "clip": "tray",
+        "sample0": 5088000,
+        "length": 228440,
+        "gap_ms": 334.38,
+        "lag_samples": 0,
+        "match": 0.98589,
+        "voice_only_match": 0.99994,
+        "edge_match": 0.93939
+      },
+      {
+        "clip": "end",
+        "sample0": 5332800,
+        "length": 281881,
+        "gap_ms": 340.83,
+        "lag_samples": 0,
+        "match": 0.98559,
+        "voice_only_match": 0.99995,
+        "edge_match": 0.95645
+      }
+    ]
+  }
+}

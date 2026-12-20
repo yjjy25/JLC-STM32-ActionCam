@@ -1,0 +1,62 @@
+[
+ {
+  "offset": 990000,
+  "duration": 7597910,
+  "text": "摄像头"
+ },
+ {
+  "offset": 8833330,
+  "duration": 3308750,
+  "text": "输出"
+ },
+ {
+  "offset": 12387080,
+  "duration": 3676660,
+  "text": "压缩"
+ },
+ {
+  "offset": 16186250,
+  "duration": 5147080,
+  "text": "图像"
+ },
+ {
+  "offset": 26960830,
+  "duration": 3676660,
+  "text": "拍照"
+ },
+ {
+  "offset": 30882500,
+  "duration": 1837910,
+  "text": "存"
+ },
+ {
+  "offset": 32720410,
+  "duration": 4289160,
+  "text": "单张"
+ },
+ {
+  "offset": 40563750,
+  "duration": 4411660,
+  "text": "录像"
+ },
+ {
+  "offset": 45097910,
+  "duration": 1347910,
+  "text": "就"
+ },
+ {
+  "offset": 46446250,
+  "duration": 3676250,
+  "text": "逐帧"
+ },
+ {
+  "offset": 50122500,
+  "duration": 3553750,
+  "text": "写进"
+ },
+ {
+  "offset": 53799160,
+  "duration": 4656660,
+  "text": "文件"
+ }
+]

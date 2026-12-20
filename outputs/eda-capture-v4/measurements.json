@@ -1,0 +1,110 @@
+{
+  "client": "JLCEDA Pro 4.1.128.eafc08c8",
+  "client_px": [
+    2556,
+    1443
+  ],
+  "dpi": 192,
+  "schematic_drc": [],
+  "stages": [
+    {
+      "commit": "efba96f",
+      "stage": "01-layout",
+      "ratlines": 217,
+      "dimensions": [
+        1480,
+        1220
+      ]
+    },
+    {
+      "commit": "706d545",
+      "stage": "02-power",
+      "ratlines": 51,
+      "dimensions": [
+        1480,
+        1220
+      ]
+    },
+    {
+      "commit": "320e6bf",
+      "stage": "03-DCMI",
+      "ratlines": 36,
+      "dimensions": [
+        1480,
+        1220
+      ]
+    },
+    {
+      "commit": "c989278",
+      "stage": "04-SPI2",
+      "ratlines": 25,
+      "dimensions": [
+        1480,
+        1220
+      ]
+    },
+    {
+      "commit": "d76d220",
+      "stage": "05-control",
+      "ratlines": 12,
+      "dimensions": [
+        1480,
+        1220
+      ]
+    },
+    {
+      "commit": "1e3232d",
+      "stage": "06-routed",
+      "ratlines": 0,
+      "dimensions": [
+        1480,
+        1220
+      ]
+    }
+  ],
+  "pcb": {
+    "strict": true,
+    "drc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1797701566922,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "ratlines": 0
+  }
+}

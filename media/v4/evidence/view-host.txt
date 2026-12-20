@@ -1,0 +1,3 @@
+PASS thumbnail decoder, QVGA + VGA, truncated inputs rejected
+PASS QVGA LCD 160x80, image 104x78, max row MAE=8.40, mean error=3.90/255
+PASS VGA LCD 160x80, image 104x78, max row MAE=4.59, mean error=3.97/255

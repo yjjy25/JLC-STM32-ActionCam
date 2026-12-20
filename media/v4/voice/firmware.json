@@ -1,0 +1,47 @@
+[
+ {
+  "offset": 990000,
+  "duration": 3186250,
+  "text": "编译"
+ },
+ {
+  "offset": 4176660,
+  "duration": 2205830,
+  "text": "出"
+ },
+ {
+  "offset": 6627500,
+  "duration": 1960830,
+  "text": "四"
+ },
+ {
+  "offset": 8588330,
+  "duration": 1960830,
+  "text": "套"
+ },
+ {
+  "offset": 10671660,
+  "duration": 4534160,
+  "text": "固件"
+ },
+ {
+  "offset": 17779580,
+  "duration": 5760000,
+  "text": "逐字节"
+ },
+ {
+  "offset": 23661660,
+  "duration": 4166660,
+  "text": "核对"
+ },
+ {
+  "offset": 28073330,
+  "duration": 3186250,
+  "text": "烧录"
+ },
+ {
+  "offset": 31382500,
+  "duration": 4902080,
+  "text": "数据"
+ }
+]

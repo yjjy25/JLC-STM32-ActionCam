@@ -1,0 +1,9 @@
+PASS truncated prefixes rejected=10041, SOI offset and bad lengths
+PASS segment=600, injected sink failures=20
+PASS AVI frames=75, peak JPEG=10093 bytes, simulated duration=7508 ms
+PASS FAT16: no card, invalid filesystem, photo, video, empty segment, filename collision
+PASS reserve: stopped at 2 frame(s) with space for idx1
+PASS removal: no writes after unplug, fault latch and remount
+PASS decoded=75/75, index=75/75, odd packets=44, max frame MAE=1.619/255, file=755974 bytes
+Synthetic chart only. No hardware measurements.
+PASS independent FAT walk: two matching FAT copies, 4 files, 769 distinct clusters, decoded 37/37 frames
