@@ -10,6 +10,8 @@ GitHub 仓库的 README、项目演示视频的发布标题或简介都完整保
 
 **立项状态**　新工程开发中。尚未打样、上电或拍摄。拟用于工具生态赛道，命令行工具独立运行，无需模型密钥。前置练习为 [555 呼吸灯](https://github.com/yjjy25/JLC-555-Breathe)。
 
+仓库内同时保留了可直接复现的 [555 呼吸灯板示例](examples/JLC-555-Breathe/)，包含嘉立创 EDA 工程、制造文件和测试脚本。
+
 **[观看 TRAIL 407 设计过程 v4（1 分 57.9 秒）](media/TRAIL407-R1-camera-v4.mp4)** · [12 张关键帧](media/TRAIL407-R1-camera-v4-preview.jpg) · [中文字幕](media/TRAIL407-R1-camera-v4.srt) · [章节与验证说明](media/README.md)
 
 视频从嘉立创专业版的三页原理图开始，展示六次布线记录、DRC、制造文件和固件回放。片中的主板和托架为三维预览，取景与录像来自电脑离线测试。
@@ -64,7 +66,7 @@ python -m unittest discover -s tests -v
 
 核心核验器只依赖 Python 标准库，模型只负责返回一个 JSON 计划，物理脚号、网表、制造包和电源结论由本地代码重新计算。这样可替换不同厂商的 API，不把模型生成的代码直接执行，也不把密钥、原始思考或事件流写入仓库。
 
-先运行三个离线复现样例。它们来自已实际调用的 DeepSeek、千问和 GLM，答案内容不含密钥。
+先阅读 [可运行示例说明](examples/README.md)，再运行三个离线复现样例。它们来自已实际调用的 DeepSeek、千问和 GLM，答案内容不含密钥。
 
 ```sh
 python -m camcheck reproduce --answer examples/model-plans/deepseek-v4.1-flash-1214.json --out build/reproduce-deepseek

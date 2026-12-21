@@ -1,0 +1,2319 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J1
+FOOTPRINT
+TYPE-C-SMD_TYPE-C-31-M-16
+PARTTYPE
+TYPE-C-31-M-16
+DESCRIPTION
+连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+85℃;
+Component Kind
+Standard
+Footprint
+TYPE-C-SMD_TYPE-C-31-M-16
+Designator
+J1
+LCSC Part Name
+Type-C 母 卧贴
+Supplier Part
+C283541
+Manufacturer
+韩国韩荣
+Manufacturer Part
+TYPE-C-31-M-16
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/TYPE-C-31-M-16/269352.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+TYPE-C-SMD_6P-L8.9-W6.8-H3.2-P1.00
+Connector Type
+Type-C
+Protocol Standard
+-
+Gender
+母
+Mounting Type
+卧贴
+Number of Contacts
+6P
+Number of Ports
+1
+Current Rating-Power
+3A
+Voltage Rating
+20V
+Connect-Disconnect Life
+3千次
+Length
+6.8mm
+Operating Temperature
+-30℃~+85℃
+Name
+TYPE-C-31-M-16
+Description
+连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+85℃;
+Unique ID
+gge1
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I2
+Device
+TYPE-C-31-M-16
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0805
+PARTTYPE
+CL21A475KAQNNNE
+DESCRIPTION
+容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C1
+LCSC Part Name
+4.7uF ±10% 25V
+Supplier Part
+C1779
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21A475KAQNNNE
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21A475KAQNNNE/2131.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+4.7uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+4.7uF
+Description
+容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge9
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I10
+Device
+CL21A475KAQNNNE
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0805
+PARTTYPE
+CL21A106KAYNNNE_C15850
+DESCRIPTION
+容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C2
+LCSC Part Name
+10uF ±10% 25V
+Supplier Part
+C15850
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21A106KAYNNNE
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+10uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+10uF
+Description
+容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge10
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I11
+Device
+CL21A106KAYNNNE_C15850
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0805
+PARTTYPE
+CL21B105KBFNNNE
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C3
+LCSC Part Name
+1uF ±10% 50V
+Supplier Part
+C28323
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21B105KBFNNNE
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21B105KBFNNNE/29074.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge16
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I18
+Device
+CL21B105KBFNNNE
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0805
+PARTTYPE
+CL21A226MAQNNNE
+DESCRIPTION
+容值:22uF;精度:±20%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C4
+LCSC Part Name
+22uF ±20% 25V
+Supplier Part
+C45783
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21A226MAQNNNE
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21A226MAQNNNE/46786.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+22uF
+Tolerance
+±20%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+22uF
+Description
+容值:22uF;精度:±20%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge18
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I20
+Device
+CL21A226MAQNNNE
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0805
+PARTTYPE
+CL21B103KBANNNC
+DESCRIPTION
+容值:10nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C5
+LCSC Part Name
+10nF ±10% 50V
+Supplier Part
+C1710
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21B103KBANNNC
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21B103KBANNNC/2062.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+10nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+10nF
+Description
+容值:10nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge19
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I21
+Device
+CL21B103KBANNNC
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0805
+PARTTYPE
+CL21B104KBCNNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C6
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1711
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21B104KBCNNNC
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21B104KBCNNNC/2063.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge20
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I22
+Device
+CL21B104KBCNNNC
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0805
+PARTTYPE
+CL21B104KBCNNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C7
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1711
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21B104KBCNNNC
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21B104KBCNNNC/2063.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge28
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I30
+Device
+CL21B104KBCNNNC
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0805
+PARTTYPE
+CL21B102KBANNNC
+DESCRIPTION
+容值:1nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Footprint
+C0805
+Designator
+C8
+LCSC Part Name
+1nF ±10% 50V
+Supplier Part
+C51210
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL21B102KBANNNC
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL21B102KBANNNC/52223.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+1nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+1nF
+Description
+容值:1nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge29
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I31
+Device
+CL21B102KBANNNC
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+SOD-123_L2.7-W1.6-LS3.7-RD-1
+PARTTYPE
+B5819W SL
+DESCRIPTION
+二极管配置:独立式;正向压降(Vf):600mV@1A;直流反向耐压(Vr):40V;整流电流:1A;
+Component Kind
+Standard
+Footprint
+SOD-123_L2.7-W1.6-LS3.7-RD-1
+Designator
+D1
+LCSC Part Name
+电压:40V 电流:1A
+Supplier Part
+C8598
+Manufacturer
+CJ(江苏长电/长晶)
+Manufacturer Part
+B5819W SL
+Supplier Footprint
+SOD-123
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/B5819W%2520SL/9093.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+SOD-123_L2.7-W1.6-LS3.7-RD-1
+Diode Configuration
+独立式
+Voltage - Forward(Vf@If)
+600mV@1A
+Voltage - DC Reverse(Vr)
+40V
+Current - Rectified
+1A
+Reverse Leakage Current (Ir)
+-
+Non-Repetitive Peak Forward Surge Current
+9A
+Name
+B5819W SL
+Description
+二极管配置:独立式;正向压降(Vf):600mV@1A;直流反向耐压(Vr):40V;整流电流:1A;
+Unique ID
+gge13
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I14
+Device
+B5819W SL
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+LED0805-R-RD
+PARTTYPE
+KT-0805Y
+DESCRIPTION
+灯头类型:-;发光颜色:黄色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:-;波长:584nm~594nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:175mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Footprint
+LED0805-R-RD
+Designator
+D2
+LCSC Part Name
+0805 黄灯 高亮
+Supplier Part
+C2296
+Manufacturer
+KENTO
+Manufacturer Part
+KT-0805Y
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0805Y/2669.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+LED0805-RD
+Lamp Holder Type
+-
+Illumination Color
+黄色
+Voltage - Forward(Vf)
+1.8V~2.4V
+Power(Watts)
+40mW
+Forward Current
+-
+Wavelength - Dominant
+584nm~594nm
+Peak Wavelength
+596nm
+Diode Configuration
+独立二极管
+Lens Color
+无色透明透镜
+Color Temperature
+-
+Luminous Intensity
+175mcd
+Viewing Angle
+120°
+Mounting Style
+-
+Operating Temperature
+-40℃~+85℃
+Name
+KT-0805Y
+Description
+灯头类型:-;发光颜色:黄色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:-;波长:584nm~594nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:175mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;
+Unique ID
+gge8
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I9
+Device
+KT-0805Y
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+D3
+FOOTPRINT
+LED0805-R-RD
+PARTTYPE
+17-21SURC/S530-A3/TR8
+DESCRIPTION
+灯头类型:-;发光颜色:橙红色;正向压降(Vf):2V;功率:60mW;正向电流:20mA;波长:624nm;二极管配置:-;透镜颜色:无色透明透镜;色温:-;发光强度:41mcd~61mcd;发光角度:140°;载带方式:-;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Footprint
+LED0805-R-RD
+Designator
+D3
+LCSC Part Name
+17-21SURC/S530-A3/TR8 停产
+Supplier Part
+C72037
+Manufacturer
+EVERLIGHT(亿光)
+Manufacturer Part
+17-21SURC/S530-A3/TR8
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+LED0805-RD
+Lamp Holder Type
+-
+Illumination Color
+橙红色
+Voltage - Forward(Vf)
+2V
+Power(Watts)
+60mW
+Forward Current
+20mA
+Wavelength - Dominant
+624nm
+Peak Wavelength
+632nm
+Diode Configuration
+-
+Lens Color
+无色透明透镜
+Color Temperature
+-
+Luminous Intensity
+41mcd~61mcd
+Viewing Angle
+140°
+Mounting Style
+-
+Operating Temperature
+-40℃~+85℃
+Name
+17-21SURC/S530-A3/TR8
+Description
+灯头类型:-;发光颜色:橙红色;正向压降(Vf):2V;功率:60mW;正向电流:20mA;波长:624nm;二极管配置:-;透镜颜色:无色透明透镜;色温:-;发光强度:41mcd~61mcd;发光角度:140°;载带方式:-;工作温度:-40℃~+85℃;
+Unique ID
+gge30
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I32
+Device
+17-21SURC/S530-A3/TR8
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+F1
+FOOTPRINT
+F1206
+PARTTYPE
+K1206L050/24AR
+DESCRIPTION
+耐压(Vmax):24V;最大电流(Imax):40A;保持电流(Ihold):500mA;跳闸电流(Itrip):1A;
+Component Kind
+Standard
+Footprint
+F1206
+Designator
+F1
+LCSC Part Name
+特性：RoHS合规。 更快的脱扣速度。 尺寸为1206，可表面贴装，固态。
+Supplier Part
+C2892421
+Manufacturer
+KUU
+Manufacturer Part
+K1206L050/24AR
+Supplier Footprint
+1206
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/K1206L050%252F24AR/3124040.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+F1206_L3.2-W1.7-H0.6
+Voltage - Max
+24V
+Current - Max
+40A
+Hold Current
+500mA
+Trip Current
+1A
+Power Dissipation
+500mW
+Resistance - Initial (Ri) (Min)
+150mΩ
+Resistance - Post Trip (R1) (Max)
+1.1Ω
+Time to Trip(Max)
+100ms
+Operating Temperature
+-40℃~+85℃
+Length
+-
+Width
+-
+Height
+-
+Pitch
+-
+Name
+K1206L050/24AR
+Description
+耐压(Vmax):24V;最大电流(Imax):40A;保持电流(Ihold):500mA;跳闸电流(Itrip):1A;
+Unique ID
+gge4
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I5
+Device
+K1206L050/24AR
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+J2
+FOOTPRINT
+CONN-TH_B2B-PH-K-S
+PARTTYPE
+B2B-PH-K-S(LF)(SN)
+DESCRIPTION
+插针结构:1x2P;间距:2mm;安装方式:直插;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Name
+B2B-PH-K-S(LF)(SN)
+Designator
+J2
+Footprint
+CONN-TH_B2B-PH-K-S
+LCSC Part Name
+1x2P 间距:2mm 直插 系列:PH
+Supplier Part
+C131337
+Manufacturer
+JST
+Manufacturer Part
+B2B-PH-K-S(LF)(SN)
+Supplier Footprint
+插件,P=2mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/B2B-PH-K-S(LF)(SN)/142630.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+CONN-TH_B2B-PH-K-S
+Pins Structure
+1x2P
+Pitch
+2mm
+Mounting Type
+直插
+Reference Series
+PH
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Row Spacing
+-
+Current Rating
+2A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+100V
+Plastic Material
+PA66
+Flame Retardant Rating
+UL94V-0
+Supplementary Features
+打K脚
+Color
+白色
+Z-Height of the Board
+6mm
+X-Length of Bottom Edge on Board (Spacing Line)
+5.9mm
+Y-Width of Bottom Edge on Board
+4.5mm
+Description
+插针结构:1x2P;间距:2mm;安装方式:直插;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+Unique ID
+gge11
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I12
+Device
+B2B-PH-K-S(LF)(SN)
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+AO3401A_C15127
+DESCRIPTION
+数量:1个P沟道;漏源电压(Vdss):30V;连续漏极电流(Id):4A;导通电阻(RDS(on)):47mΩ@10V；85mΩ@2.5V；60mΩ@4.5V;耗散功率(Pd):-;阈值电压(Vgs(th)):900mV;
+Component Kind
+Standard
+Name
+AO3401A
+Designator
+Q1
+Footprint
+SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
+LCSC Part Name
+1个P沟道 耐压:30V 电流:4A
+Supplier Part
+C15127
+Manufacturer
+AOS
+Manufacturer Part
+AO3401A
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/AO3401A/15801.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Number
+1个P沟道
+Drain to Source Voltage
+30V
+Current - Continuous Drain(Id)
+4A
+RDS(on)
+47mΩ@10V；85mΩ@2.5V；60mΩ@4.5V
+Pd - Power Dissipation
+-
+Gate Threshold Voltage (Vgs(th))
+900mV
+Gate Charge(Qg)
+14nC@10V
+Input Capacitance(Ciss)
+645pF
+Reverse Transfer Capacitance (Crss@Vds)
+55pF
+Operating Temperature
+-
+Type
+-
+Output Capacitance(Coss)
+80pF
+Description
+数量:1个P沟道;漏源电压(Vdss):30V;连续漏极电流(Id):4A;导通电阻(RDS(on)):47mΩ@10V；85mΩ@2.5V；60mΩ@4.5V;耗散功率(Pd):-;阈值电压(Vgs(th)):900mV;
+Unique ID
+gge12
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I13
+Device
+AO3401A_C15127
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F5101T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+5.1kΩ
+Designator
+R1
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 5.1kΩ ±1%
+Supplier Part
+C27834
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F5101T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F5101T5E/28584.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+5.1kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge2
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I3
+Device
+0805W8F5101T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F5101T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+5.1kΩ
+Designator
+R2
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 5.1kΩ ±1%
+Supplier Part
+C27834
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F5101T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F5101T5E/28584.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+5.1kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge3
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I4
+Device
+0805W8F5101T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1202T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:12kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+12kΩ
+Designator
+R3
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 12kΩ ±1%
+Supplier Part
+C17444
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1202T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1202T5E/18132.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+12kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:12kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge6
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I7
+Device
+0805W8F1202T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F2201T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:2.2kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+2.2kΩ
+Designator
+R4
+Footprint
+R0805
+LCSC Part Name
+2.2kΩ ±1% 125mW 厚膜电阻
+Supplier Part
+C17520
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F2201T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F2201T5E/18208.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+2.2kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:2.2kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge7
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I8
+Device
+0805W8F2201T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1002T5E_C17414
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+10kΩ
+Designator
+R5
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 10kΩ ±1%
+Supplier Part
+C17414
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1002T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1002T5E/18102.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge14
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I15
+Device
+0805W8F1002T5E_C17414
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1003T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+100kΩ
+Designator
+R6
+Footprint
+R0805
+LCSC Part Name
+100kΩ ±1% 125mW 厚膜电阻
+Supplier Part
+C149504
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1003T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1003T5E/160838.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge21
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I23
+Device
+0805W8F1003T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1004T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+1MΩ
+Designator
+R7
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 1MΩ ±1%
+Supplier Part
+C17514
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1004T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1004T5E/18202.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+1MΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge23
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I25
+Device
+0805W8F1004T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F4703T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:470kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+470kΩ
+Designator
+R8
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 470kΩ ±1%
+Supplier Part
+C17709
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F4703T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F4703T5E/18397.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+470kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:470kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge24
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I26
+Device
+0805W8F4703T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R9
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1003T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+100kΩ
+Designator
+R9
+Footprint
+R0805
+LCSC Part Name
+100kΩ ±1% 125mW 厚膜电阻
+Supplier Part
+C149504
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1003T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1003T5E/160838.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge25
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I27
+Device
+0805W8F1003T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R10
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1202T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:12kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+12kΩ
+Designator
+R10
+Footprint
+R0805
+LCSC Part Name
+厚膜电阻 12kΩ ±1%
+Supplier Part
+C17444
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1202T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1202T5E/18132.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+12kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:12kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge26
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I28
+Device
+0805W8F1202T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+R11
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1500T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:150Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Name
+150Ω
+Designator
+R11
+Footprint
+R0805
+LCSC Part Name
+150Ω ±1% 125mW 厚膜电阻
+Supplier Part
+C17471
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1500T5E
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0805W8F1500T5E/18159.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+150Ω
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:150Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Unique ID
+gge27
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I29
+Device
+0805W8F1500T5E
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+SW1
+FOOTPRINT
+SW-TH_SK12D07VG3
+PARTTYPE
+SK12D07VG3
+DESCRIPTION
+电路结构:单刀双掷;安装方式:弯插;开关颜色:黑色;额定电流:500mA;额定电压:50V;工作寿命:5千次;
+Component Kind
+Standard
+Footprint
+SW-TH_SK12D07VG3
+Designator
+SW1
+LCSC Part Name
+SK12D07VG3
+Supplier Part
+C431547
+Manufacturer
+SHOU HAN(首韩)
+Manufacturer Part
+SK12D07VG3
+Supplier Footprint
+插件,8.7x4.4mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/SK12D07VG3/427904.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+SW-TH_SK12D07VG3
+Circuit
+单刀双掷
+Actuator Style
+矩形柱状
+Termination Style
+PC引脚
+Length
+8.7mm
+Width
+4.4mm
+Switch Height
+4.7mm
+Mounting Type
+弯插
+Actuator Color
+黑色
+Current Rating
+500mA
+Voltage Rating
+50V
+Life
+5千次
+Operating Force
+200gf
+Contact Material
+磷青铜
+Contact Finish
+银
+Actuator Length
+2mm
+Operating Temperature
+-10℃~+50℃
+Name
+SK12D07VG3
+Description
+电路结构:单刀双掷;安装方式:弯插;开关颜色:黑色;额定电流:500mA;额定电压:50V;工作寿命:5千次;
+Unique ID
+gge15
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I16
+Device
+SK12D07VG3
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL
+PARTTYPE
+MCP73831T-2ACI/OT
+DESCRIPTION
+工作电压:3.75V~6V;最大充电电流:550mA;电池类型:锂电池;电池节数:1;
+Component Kind
+Standard
+Footprint
+SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL
+Designator
+U1
+LCSC Part Name
+单节锂离子/锂聚合物充电管理控制器
+Supplier Part
+C424093
+Manufacturer
+MICROCHIP(美国微芯)
+Manufacturer Part
+MCP73831T-2ACI/OT
+Supplier Footprint
+SOT-23-5
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MCP73831T-2ACI%252FOT/417116.html
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95
+The Chip Type
+充电芯片
+Voltage - Supply
+3.75V~6V
+Charge Current - Max
+550mA
+Charging Saturation Voltage
+4.2V
+End-Off Voltage
+-
+Type of Battery
+锂电池
+Number of Cells
+1
+Operating Temperature
+-40℃~+85℃
+Battery Temperature Detection
+不支持
+0V Battery Charge
+-
+Supply Current (Iq)
+53uA
+Balance Current
+-
+Interface
+-
+Features
+恒压充电；恒流充电；自动再充电；充电终止；可编程充电电流；反向电流阻断；欠压锁定；涓流充电
+Name
+MCP73831T-2ACI/OT
+Description
+工作电压:3.75V~6V;最大充电电流:550mA;电池类型:锂电池;电池节数:1;
+Unique ID
+gge5
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I6
+Device
+MCP73831T-2ACI/OT
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+LMC555CMX/NOPB
+DESCRIPTION
+LMC555 业界最小的 555 计时器，具有低功耗、高精度和 3MHz 的最大频率
+Component Kind
+Standard
+Name
+LMC555CMX/NOPB
+Designator
+U2
+Footprint
+SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL
+LCSC Part Name
+CMOS定时器
+Supplier Part
+C90760
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+LMC555CMX/NOPB
+Supplier Footprint
+SOIC-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/gpn/lmc555
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27
+Timer Number
+1
+Voltage - Supply
+1.5V~15V
+Output Current
+-
+Supply Current
+50uA
+Operating Temperature
+-40℃~+85℃
+Features
+占空比可调振荡；复位功能
+Description
+LMC555 业界最小的 555 计时器，具有低功耗、高精度和 3MHz 的最大频率
+Unique ID
+gge17
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I19
+Device
+LMC555CMX/NOPB
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR
+PARTTYPE
+TLV9001IDBVR
+DESCRIPTION
+放大器数:1;轨到轨:轨到轨输入,轨到轨输出;增益带宽积(GBW):1MHz;输入失调电压(Vos):1.6mV;压摆率(SR):2V/us;输入偏置电流(Ib):5pA;
+Component Kind
+Standard
+Footprint
+SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR
+Designator
+U3
+LCSC Part Name
+适用于成本敏感型系统的低功耗、轨到轨输入输出、1MHz 运算放大器
+Supplier Part
+C398363
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+TLV9001IDBVR
+Supplier Footprint
+SOT-23-5
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/ds/symlink/tlv9001.pdf
+Supplier
+LCSC
+Add into BOM
+yes
+3D Model Title
+SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95
+Number of Channels
+1
+Rail to Rail
+轨到轨输入,轨到轨输出
+Gain Bandwidth Product
+1MHz
+Vos - Input Offset Voltage
+1.6mV
+Input Offset Voltage Drift(Vos TC)
+600nV/℃
+Slew Rate
+2V/us
+Ib - Input Bias Current
+5pA
+Input Offset Current(Ios)
+2pA
+Input Voltage Noise Density
+4.7nV/√Hz@1kHz
+Common Mode Rejection Ratio(CMRR)
+86dB
+Quiescent Current
+60uA
+Output Current
+40mA
+Operating Temperature
+-40℃~+125℃
+Single supply
+1.8V~5.5V
+Dual Supply
+-2.75V~-900mV；900mV~2.75V
+Features
+使能/关断功能；EMI滤波/RF抑制
+Name
+TLV9001IDBVR
+Description
+放大器数:1;轨到轨:轨到轨输入,轨到轨输出;增益带宽积(GBW):1MHz;输入失调电压(Vos):1.6mV;压摆率(SR):2V/us;输入偏置电流(Ib):5pA;
+Unique ID
+gge22
+Reuse Block
+
+Group ID
+
+Channel ID
+$1I24
+Device
+TLV9001IDBVR
+PCB Layer
+TopLayer
+Convert to PCB
+yes
+
+*
+]
+(
+GND 
+J1-1 TYPE-C-31-M-16-1 Passive 
+J1-2 TYPE-C-31-M-16-2 Passive 
+J1-3 TYPE-C-31-M-16-3 Passive 
+J1-4 TYPE-C-31-M-16-4 Passive 
+J1-B12 TYPE-C-31-M-16-B12 Passive 
+J1-A12 TYPE-C-31-M-16-A12 Passive 
+C1-2 CL21A475KAQNNNE-2 Passive 
+C2-2 CL21A106KAYNNNE_C15850-2 Passive 
+C3-2 CL21B105KBFNNNE-2 Passive 
+C4-2 CL21A226MAQNNNE-2 Passive 
+C5-2 CL21B103KBANNNC-2 Passive 
+C6-2 CL21B104KBCNNNC-2 Passive 
+C7-2 CL21B104KBCNNNC-2 Passive 
+J2-2 B2B-PH-K-S(LF)(SN)-2 Passive 
+R1-2 0805W8F5101T5E-2 Passive 
+R2-2 0805W8F5101T5E-2 Passive 
+R3-2 0805W8F1202T5E-2 Passive 
+R5-2 0805W8F1002T5E_C17414-2 Passive 
+R8-2 0805W8F4703T5E-2 Passive 
+R11-2 0805W8F1500T5E-2 Passive 
+SW1-4 SK12D07VG3-4 Passive 
+SW1-5 SK12D07VG3-5 Passive 
+U1-2 MCP73831T-2ACI/OT-2 Passive 
+U2-1 LMC555CMX/NOPB-1 Passive 
+U3-2 TLV9001IDBVR-2 Passive 
+)
+(
+VBUS 
+J1-B9 TYPE-C-31-M-16-B9 Passive 
+J1-A9 TYPE-C-31-M-16-A9 Passive 
+F1-1 K1206L050/24AR-1 Passive 
+)
+(
+CC1 
+J1-A5 TYPE-C-31-M-16-A5 Passive 
+R1-1 0805W8F5101T5E-1 Passive 
+)
+(
+CC2 
+J1-B5 TYPE-C-31-M-16-B5 Passive 
+R2-1 0805W8F5101T5E-1 Passive 
+)
+(
+VUSB 
+C1-1 CL21A475KAQNNNE-1 Passive 
+D1-2 B5819W SL-2 Passive 
+F1-2 K1206L050/24AR-2 Passive 
+Q1-1 AO3401A_C15127-1 Passive 
+R4-1 0805W8F2201T5E-1 Passive 
+R5-1 0805W8F1002T5E_C17414-1 Passive 
+U1-4 MCP73831T-2ACI/OT-4 Passive 
+)
+(
+BAT 
+C2-1 CL21A106KAYNNNE_C15850-1 Passive 
+J2-1 B2B-PH-K-S(LF)(SN)-1 Passive 
+Q1-3 AO3401A_C15127-3 Passive 
+U1-3 MCP73831T-2ACI/OT-3 Passive 
+)
+(
+VLED 
+C3-1 CL21B105KBFNNNE-1 Passive 
+C6-1 CL21B104KBCNNNC-1 Passive 
+C7-1 CL21B104KBCNNNC-1 Passive 
+R9-2 0805W8F1003T5E-2 Passive 
+SW1-2 SK12D07VG3-2 Passive 
+U2-4 LMC555CMX/NOPB-4 Passive 
+U2-8 LMC555CMX/NOPB-8 Passive 
+U3-5 TLV9001IDBVR-5 Passive 
+)
+(
+RAMP 
+C4-1 CL21A226MAQNNNE-1 Passive 
+R6-2 0805W8F1003T5E-2 Passive 
+R7-1 0805W8F1004T5E-1 Passive 
+U2-2 LMC555CMX/NOPB-2 Passive 
+U2-6 LMC555CMX/NOPB-6 Passive 
+)
+(
+CTRL 
+C5-1 CL21B103KBANNNC-1 Passive 
+U2-5 LMC555CMX/NOPB-5 Passive 
+)
+(
+LED_A 
+C8-1 CL21B102KBANNNC-1 Passive 
+D3-1 17-21SURC/S530-A3/TR8-1 Passive 
+U3-1 TLV9001IDBVR-1 Passive 
+)
+(
+FB 
+C8-2 CL21B102KBANNNC-2 Passive 
+R9-1 0805W8F1003T5E-1 Passive 
+R10-1 0805W8F1202T5E-1 Passive 
+U3-4 TLV9001IDBVR-4 Passive 
+)
+(
+SYS 
+D1-1 B5819W SL-1 Passive 
+Q1-2 AO3401A_C15127-2 Passive 
+SW1-3 SK12D07VG3-3 Passive 
+)
+(
+CHG_A 
+D2-1 KT-0805Y-1 Passive 
+R4-2 0805W8F2201T5E-2 Passive 
+)
+(
+STAT 
+D2-2 KT-0805Y-2 Passive 
+U1-1 MCP73831T-2ACI/OT-1 Passive 
+)
+(
+SENSE 
+D3-2 17-21SURC/S530-A3/TR8-2 Passive 
+R10-2 0805W8F1202T5E-2 Passive 
+R11-1 0805W8F1500T5E-1 Passive 
+)
+(
+PROG 
+R3-1 0805W8F1202T5E-1 Passive 
+U1-5 MCP73831T-2ACI/OT-5 Passive 
+)
+(
+DRIVE 
+R6-1 0805W8F1003T5E-1 Passive 
+U2-3 LMC555CMX/NOPB-3 Passive 
+)
+(
+LEVEL 
+R7-2 0805W8F1004T5E-2 Passive 
+R8-1 0805W8F4703T5E-1 Passive 
+U3-3 TLV9001IDBVR-3 Passive 
+)

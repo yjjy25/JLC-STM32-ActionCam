@@ -1,0 +1,11 @@
+{
+  "client": "4.1.128",
+  "parts": 30,
+  "lines": 227,
+  "vias": 3,
+  "pours": 1,
+  "ratlines": 0,
+  "board": 1,
+  "drc": "passed",
+  "drcCount": 0
+}
